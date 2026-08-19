@@ -13,7 +13,8 @@ import {
   Calendar,
   BookOpen,
   FileDown,
-  ShieldCheck
+  ShieldCheck,
+  Smartphone
 } from 'lucide-react';
 import { profileData } from '../data/profile';
 
@@ -21,9 +22,9 @@ export const About = () => {
   const cards = [
     {
       icon: GraduationCap,
-      title: "Pendidikan Formal",
-      main: "Universitas Sains dan Teknologi Indonesia (USTI)",
-      sub: "S1 Teknik Informatika (2021 – 2025)",
+      title: "Pendidikan & Kualifikasi",
+      main: "Informatics Engineering Graduate",
+      sub: "Konsentrasi Mobile Software Developer (USTI)",
       detail: `IPK: ${profileData.education.gpa}`,
       accent: "from-blue-500/20 to-indigo-500/20",
       textColor: "text-blue-500 dark:text-blue-400"
@@ -86,6 +87,19 @@ export const About = () => {
           >
             Mengenal Lebih Dekat <span className="text-gradient">Andre Sarlindo</span>
           </motion.h2>
+
+          <motion.div
+            initial={{ opacity: 0, y: 15 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="mt-3 flex justify-center"
+          >
+            <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-white/10 text-xs font-semibold text-slate-700 dark:text-slate-300 shadow-xs">
+              <Smartphone className="w-3.5 h-3.5" style={{ color: 'var(--primary-color)' }} />
+              <span>Mobile Software Developer Concentration & Informatics Engineering Graduate</span>
+            </span>
+          </motion.div>
 
           <motion.p
             initial={{ opacity: 0, y: 15 }}
@@ -178,6 +192,10 @@ export const About = () => {
                 <div className="flex items-center gap-1.5">
                   <Building2 className="w-4 h-4 text-brand-500" />
                   <span>Universitas Sains dan Teknologi Indonesia</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <Smartphone className="w-4 h-4 text-brand-500" />
+                  <span>Konsentrasi: Mobile Software Developer</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <MapPin className="w-4 h-4 text-brand-500" />
