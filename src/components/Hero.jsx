@@ -15,47 +15,45 @@ import {
   FileDown
 } from 'lucide-react';
 import { profileData } from '../data/profile';
-
-const typingTitles = [
-  "Fullstack Web Developer & IT Specialist",
-  "Mobile Software Developer & Informatics Engineering Graduate",
-  "React & Laravel Developer",
-  "S1 Teknik Informatika (USTI Pekanbaru)",
-  "GIS & Web Application Developer"
-];
+import { useLanguage } from '../context/LanguageContext';
 
 export const Hero = () => {
+  const { t, lang } = useLanguage();
   const [titleIndex, setTitleIndex] = useState(0);
   const [displayedText, setDisplayedText] = useState('');
   const [isDeleting, setIsDeleting] = useState(false);
 
+  const typingTitles = t.hero.typingTitles;
+
   useEffect(() => {
-    const currentTitle = typingTitles[titleIndex];
+    setTitleIndex(0);
+    setDisplayedText('');
+    setIsDeleting(false);
+  }, [lang]);
+
+  useEffect(() => {
+    const currentTitle = typingTitles[titleIndex] || typingTitles[0];
     let timeout;
 
     if (!isDeleting && displayedText.length < currentTitle.length) {
-      // Mengetik huruf per huruf
       timeout = setTimeout(() => {
         setDisplayedText(currentTitle.slice(0, displayedText.length + 1));
       }, 70);
     } else if (!isDeleting && displayedText.length === currentTitle.length) {
-      // Jeda setelah selesai mengetik kalimat utuh
       timeout = setTimeout(() => {
         setIsDeleting(true);
       }, 2000);
     } else if (isDeleting && displayedText.length > 0) {
-      // Menghapus huruf per huruf
       timeout = setTimeout(() => {
         setDisplayedText(currentTitle.slice(0, displayedText.length - 1));
       }, 35);
     } else if (isDeleting && displayedText.length === 0) {
-      // Ganti ke judul berikutnya
       setIsDeleting(false);
       setTitleIndex((prev) => (prev + 1) % typingTitles.length);
     }
 
     return () => clearTimeout(timeout);
-  }, [displayedText, isDeleting, titleIndex]);
+  }, [displayedText, isDeleting, titleIndex, typingTitles]);
 
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden bg-grid-pattern">
@@ -81,7 +79,7 @@ export const Hero = () => {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
-              {profileData.badge}
+              {t.hero.badge}
             </motion.div>
 
             {/* Main Heading */}
@@ -91,7 +89,7 @@ export const Hero = () => {
               transition={{ duration: 0.7, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
               className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.15]"
             >
-              Hi, I'm{' '}
+              {t.hero.greeting}{' '}
               <span className="text-gradient inline-block">
                 {profileData.name}
               </span>
@@ -122,7 +120,7 @@ export const Hero = () => {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed"
             >
-              {profileData.heroDescription}
+              {t.hero.description}
             </motion.p>
 
             {/* CTAs */}
@@ -140,14 +138,14 @@ export const Hero = () => {
                 className="group px-6 py-3.5 rounded-xl font-semibold btn-theme-primary flex items-center justify-center gap-2"
               >
                 <FileDown className="w-4 h-4 group-hover:-translate-y-0.5 transition-transform" />
-                <span>Unduh CV (PDF)</span>
+                <span>{t.hero.downloadCv}</span>
               </a>
 
               <a
                 href="#projects"
                 className="px-6 py-3.5 rounded-xl font-semibold text-slate-800 dark:text-slate-200 bg-white/80 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700/80 shadow-md hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 flex items-center justify-center gap-2"
               >
-                <span>Lihat Proyek</span>
+                <span>{t.hero.viewProjects}</span>
                 <ArrowRight className="w-4 h-4 text-brand-500" />
               </a>
 
@@ -156,7 +154,7 @@ export const Hero = () => {
                 className="px-5 py-3.5 rounded-xl font-semibold text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-brand-500/5 transition-all duration-200 flex items-center justify-center gap-2"
               >
                 <Send className="w-4 h-4" />
-                <span>Kontak</span>
+                <span>{t.hero.contactBtn}</span>
               </a>
             </motion.div>
 

@@ -17,42 +17,45 @@ import {
   Smartphone
 } from 'lucide-react';
 import { profileData } from '../data/profile';
+import { useLanguage } from '../context/LanguageContext';
 
 export const About = () => {
+  const { t, lang } = useLanguage();
+
   const cards = [
     {
       icon: GraduationCap,
-      title: "Pendidikan & Kualifikasi",
-      main: "Informatics Engineering Graduate",
-      sub: "Konsentrasi Mobile Software Developer (USTI)",
-      detail: `IPK: ${profileData.education.gpa}`,
+      title: t.about.cards.eduTitle,
+      main: t.about.cards.eduMain,
+      sub: t.about.cards.eduSub,
+      detail: t.about.cards.eduDetail,
       accent: "from-blue-500/20 to-indigo-500/20",
       textColor: "text-blue-500 dark:text-blue-400"
     },
     {
       icon: Briefcase,
-      title: "Pengalaman & Magang",
-      main: "Instansi & Klien Bisnis",
-      sub: "Biro Perekonomian Setda Prov Riau, Dinas PUPR, Disdik, Diskominfo",
-      detail: "Fullstack Web & IT Support",
+      title: t.about.cards.expTitle,
+      main: t.about.cards.expMain,
+      sub: t.about.cards.expSub,
+      detail: t.about.cards.expDetail,
       accent: "from-emerald-500/20 to-teal-500/20",
       textColor: "text-emerald-500 dark:text-emerald-400"
     },
     {
       icon: FolderKanban,
-      title: "Fokus Portofolio",
-      main: "Sistem Informasi & GIS",
-      sub: "Aplikasi Pemerintah, GIS Kesehatan, POS PWA, & E-Commerce",
-      detail: "18+ Sistem Terimplementasi",
+      title: t.about.cards.focusTitle,
+      main: t.about.cards.focusMain,
+      sub: t.about.cards.focusSub,
+      detail: t.about.cards.focusDetail,
       accent: "from-purple-500/20 to-pink-500/20",
       textColor: "text-purple-500 dark:text-purple-400"
     },
     {
       icon: CheckCircle2,
-      title: "Status Ketersediaan",
-      main: "Open to Work",
-      sub: "Siap Berkontribusi Segera",
-      detail: "Full-Time / Remote / On-Site",
+      title: t.about.cards.readyTitle,
+      main: t.about.cards.readyMain,
+      sub: t.about.cards.readySub,
+      detail: t.about.cards.readyDetail,
       accent: "from-amber-500/20 to-orange-500/20",
       textColor: "text-amber-500 dark:text-amber-400"
     }
@@ -162,7 +165,7 @@ export const About = () => {
             
             <div className="lg:col-span-8 space-y-4">
               <h3 className="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                Dedikasi untuk Solusi Web & Sistem Berkualitas
+                {t.about.narrativeTitle}
               </h3>
               
               {profileData.aboutParagraphs.map((paragraph, idx) => (
@@ -179,10 +182,10 @@ export const About = () => {
                   </div>
                   <div>
                     <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                      Topik Skripsi / Tugas Akhir:
+                      {t.about.thesisTitle}
                     </h4>
                     <p className="text-sm font-semibold text-slate-800 dark:text-slate-200 mt-0.5 leading-snug">
-                      "{profileData.education.thesis}"
+                      "{t.about.thesisDesc}"
                     </p>
                   </div>
                 </div>
@@ -191,11 +194,11 @@ export const About = () => {
               <div className="pt-2 flex flex-wrap items-center gap-4 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-400">
                 <div className="flex items-center gap-1.5">
                   <Building2 className="w-4 h-4 text-brand-500" />
-                  <span>Universitas Sains dan Teknologi Indonesia</span>
+                  <span>{t.about.uniLabel}</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <Smartphone className="w-4 h-4 text-brand-500" />
-                  <span>Konsentrasi: Mobile Software Developer</span>
+                  <span>{t.about.concentrationLabel}</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <MapPin className="w-4 h-4 text-brand-500" />
@@ -211,13 +214,13 @@ export const About = () => {
             {/* Quick Action Box */}
             <div className="lg:col-span-4 flex flex-col justify-center p-6 rounded-2xl bg-gradient-to-br from-teal-600/10 via-emerald-600/10 to-cyan-500/10 border border-teal-500/20 text-center lg:text-left">
               <span className="text-xs font-semibold uppercase tracking-wider text-teal-600 dark:text-teal-400 mb-1">
-                Mari Berkolaborasi
+                {t.about.ctaTitle}
               </span>
               <h4 className="text-lg font-bold text-slate-900 dark:text-white mb-2">
-                Siap Berkontribusi di Tim Anda
+                {t.about.ctaSubtitle}
               </h4>
               <p className="text-xs text-slate-600 dark:text-slate-400 mb-5">
-                Unduh berkas CV resmi saya untuk informasi kualifikasi lengkap atau hubungi langsung via WhatsApp / Email.
+                {t.about.ctaDesc}
               </p>
               <div className="flex flex-col gap-2.5">
                 <a
@@ -228,13 +231,13 @@ export const About = () => {
                   className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm btn-theme-primary"
                 >
                   <FileDown className="w-4 h-4" />
-                  <span>Unduh CV (PDF)</span>
+                  <span>{t.about.ctaDownload}</span>
                 </a>
                 <a
                   href="#contact"
                   className="w-full text-center px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm text-slate-800 dark:text-slate-200 bg-white/80 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-300/80 dark:border-slate-700 transition-all"
                 >
-                  Hubungi Saya
+                  {t.about.ctaContact}
                 </a>
               </div>
             </div>

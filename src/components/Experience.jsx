@@ -11,8 +11,11 @@ import {
   Code2 
 } from 'lucide-react';
 import { experiences } from '../data/experience';
+import { useLanguage } from '../context/LanguageContext';
 
 export const Experience = () => {
+  const { t, lang } = useLanguage();
+
   return (
     <section id="experience" className="py-24 relative overflow-hidden">
       {/* Background Glow */}
@@ -30,7 +33,7 @@ export const Experience = () => {
             className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 dark:bg-brand-500/20 text-brand-600 dark:text-brand-400 text-xs font-semibold uppercase tracking-wider mb-4 border border-brand-500/20"
           >
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Career Journey</span>
+            <span>{t.experience.badge}</span>
           </motion.div>
 
           <motion.h2
@@ -40,7 +43,7 @@ export const Experience = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight"
           >
-            Pengalaman <span className="text-gradient">Profesional & Magang</span>
+            {t.experience.heading}
           </motion.h2>
 
           <motion.p
@@ -50,7 +53,7 @@ export const Experience = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-4 text-base text-slate-600 dark:text-slate-400"
           >
-            Rekam jejak pengerjaan proyek nyata, kolaborasi institusi, serta implementasi sistem informasi berbasis web.
+            {t.experience.subHeading}
           </motion.p>
         </div>
 
@@ -73,10 +76,9 @@ export const Experience = () => {
                     isEven ? 'md:flex-row-reverse' : ''
                   }`}
                 >
-                  {/* Timeline Central Node Icon */}
+                  {/* Spine Node Icon */}
                   <div
-                    className="absolute left-4 md:left-1/2 -translate-x-1/2 w-9 h-9 rounded-full text-white flex items-center justify-center shadow-lg ring-4 ring-white dark:ring-dark-bg z-20 transition-transform duration-300 group-hover:scale-110"
-                    style={{ backgroundColor: 'var(--primary-color)', boxShadow: '0 0 15px var(--primary-glow)' }}
+                    className="absolute left-4 md:left-1/2 -translate-x-1/2 w-8 h-8 rounded-full border-4 border-slate-50 dark:border-dark-bg btn-theme-primary text-white flex items-center justify-center z-10 shadow-md"
                   >
                     <Briefcase className="w-4 h-4" />
                   </div>
@@ -103,12 +105,12 @@ export const Experience = () => {
                           {exp.status === 'Aktif' ? (
                             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-[#d1fae5] dark:bg-emerald-950/70 text-[#059669] dark:text-emerald-300 border border-emerald-300/60 dark:border-emerald-500/30 shadow-xs">
                               <span className="w-2 h-2 rounded-full bg-[#10b981] animate-pulse flex-shrink-0"></span>
-                              <span>Aktif</span>
+                              <span>{t.experience.activeStatus}</span>
                             </span>
                           ) : (
                             <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">
                               <span className="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
-                              <span>Selesai</span>
+                              <span>{t.experience.completedStatus}</span>
                             </span>
                           )}
                         </div>

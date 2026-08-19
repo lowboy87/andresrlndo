@@ -9,8 +9,10 @@ import {
   Heart 
 } from 'lucide-react';
 import { profileData } from '../data/profile';
+import { useLanguage } from '../context/LanguageContext';
 
 export const Footer = () => {
+  const { t } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   const scrollToTop = () => {
@@ -18,14 +20,14 @@ export const Footer = () => {
   };
 
   const navLinks = [
-    { label: 'Home', href: '#home' },
-    { label: 'About', href: '#about' },
-    { label: 'Skills', href: '#skills' },
-    { label: 'Experience', href: '#experience' },
-    { label: 'Projects', href: '#projects' },
-    { label: 'Credentials', href: '#credentials' },
-    { label: 'Services', href: '#services' },
-    { label: 'Contact', href: '#contact' },
+    { label: t.nav.home, href: '#home' },
+    { label: t.nav.about, href: '#about' },
+    { label: t.nav.skills, href: '#skills' },
+    { label: t.nav.experience, href: '#experience' },
+    { label: t.nav.projects, href: '#projects' },
+    { label: t.nav.credentials, href: '#credentials' },
+    { label: t.nav.services, href: '#services' },
+    { label: t.nav.contact, href: '#contact' },
   ];
 
   return (
@@ -48,18 +50,18 @@ export const Footer = () => {
             </a>
 
             <p className="text-sm text-slate-400 max-w-sm leading-relaxed italic">
-              "Building modern digital solutions through technology and creativity."
+              {t.footer.tagline}
             </p>
 
             <p className="text-xs text-slate-500">
-              Fresh Graduate Teknik Informatika | Universitas Sains dan Teknologi Indonesia (USTI)
+              {t.footer.education}
             </p>
           </div>
 
           {/* Quick Navigation Links */}
           <div className="md:col-span-4">
             <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4">
-              Navigasi Cepat
+              {t.footer.quickNav}
             </h4>
             <div className="grid grid-cols-2 gap-2 text-sm">
               {navLinks.map((item) => (

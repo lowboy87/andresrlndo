@@ -3,27 +3,30 @@ import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion';
 import { 
   Moon, Sun, Menu, X, Code2, Sparkles, FileDown, 
   Home, User, Cpu, Briefcase, Layers, Award, Send, 
-  ChevronRight, Github, Linkedin, MessageCircle, Mail 
+  ChevronRight, Github, Linkedin, MessageCircle, Mail,
+  Globe
 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
+import { useLanguage } from '../context/LanguageContext';
 import { profileData } from '../data/profile';
-
-const navItems = [
-  { label: 'Home', href: '#home', icon: Home, desc: 'Beranda & Intro' },
-  { label: 'About', href: '#about', icon: User, desc: 'Profil & Pendidikan' },
-  { label: 'Skills', href: '#skills', icon: Cpu, desc: 'Keahlian & Tech Stack' },
-  { label: 'Experience', href: '#experience', icon: Briefcase, desc: 'Riwayat Pekerjaan' },
-  { label: 'Projects', href: '#projects', icon: Layers, desc: 'Koleksi Portofolio' },
-  { label: 'Credentials', href: '#credentials', icon: Award, desc: 'Sertifikasi & Lisensi' },
-  { label: 'Services', href: '#services', icon: Sparkles, desc: 'Layanan Digital' },
-  { label: 'Contact', href: '#contact', icon: Send, desc: 'Hubungi Saya' },
-];
 
 export const Navbar = () => {
   const { isDark, toggleTheme, accent, changeAccent, themes } = useTheme();
+  const { lang, setLang, t } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const navItems = [
+    { label: t.nav.home, href: '#home', icon: Home, desc: lang === 'id' ? 'Beranda & Intro' : 'Home & Intro' },
+    { label: t.nav.about, href: '#about', icon: User, desc: lang === 'id' ? 'Profil & Pendidikan' : 'Profile & Degree' },
+    { label: t.nav.skills, href: '#skills', icon: Cpu, desc: lang === 'id' ? 'Keahlian & Tech Stack' : 'Skills & Tech Stack' },
+    { label: t.nav.experience, href: '#experience', icon: Briefcase, desc: lang === 'id' ? 'Riwayat Pekerjaan' : 'Work History' },
+    { label: t.nav.projects, href: '#projects', icon: Layers, desc: lang === 'id' ? 'Koleksi Portofolio' : 'Portfolio Works' },
+    { label: t.nav.credentials, href: '#credentials', icon: Award, desc: lang === 'id' ? 'Sertifikasi & Lisensi' : 'Licenses & Orgs' },
+    { label: t.nav.services, href: '#services', icon: Sparkles, desc: lang === 'id' ? 'Layanan Digital' : 'Digital Services' },
+    { label: t.nav.contact, href: '#contact', icon: Send, desc: lang === 'id' ? 'Hubungi Saya' : 'Get in Touch' },
+  ];
 
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, {
@@ -157,8 +160,34 @@ export const Navbar = () => {
               })}
             </nav>
 
-            {/* Right Action: Palette dots, Theme Toggle & Contact Button */}
+            {/* Right Action: Language, Palette dots, Theme Toggle & Contact Button */}
             <div className="hidden md:flex items-center gap-2 flex-shrink-0">
+              {/* Language Switcher Button */}
+              <div className="flex items-center p-0.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-xs font-bold">
+                <button
+                  onClick={() => setLang('id')}
+                  aria-label="Bahasa Indonesia"
+                  className={`px-2 py-1 rounded-lg transition-all ${
+                    lang === 'id'
+                      ? 'btn-theme-primary text-white shadow-xs'
+                      : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
+                  }`}
+                >
+                  ID
+                </button>
+                <button
+                  onClick={() => setLang('en')}
+                  aria-label="English"
+                  className={`px-2 py-1 rounded-lg transition-all ${
+                    lang === 'en'
+                      ? 'btn-theme-primary text-white shadow-xs'
+                      : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
+                  }`}
+                >
+                  EN
+                </button>
+              </div>
+
               {/* Quick Color Palette Selector */}
               <div className="flex items-center gap-1.5 px-2 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60">
                 {themes.map((t) => {
@@ -201,7 +230,7 @@ export const Navbar = () => {
                 className="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 transition-all duration-200 flex-shrink-0"
               >
                 <FileDown className="w-3.5 h-3.5" style={{ color: 'var(--primary-color)' }} />
-                <span>CV</span>
+                <span>{t.nav.cv}</span>
               </a>
 
               <a
@@ -209,18 +238,28 @@ export const Navbar = () => {
                 className="px-3.5 py-1.5 rounded-xl text-xs xl:text-sm font-semibold btn-theme-primary flex items-center gap-1.5 flex-shrink-0 whitespace-nowrap"
               >
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>Hire Me</span>
+                <span>{t.nav.hireMe}</span>
               </a>
             </div>
 
-            {/* Mobile Actions: Theme Toggle & Hamburger */}
-            <div className="flex items-center gap-2 lg:hidden">
+            {/* Mobile Actions: Language, Theme Toggle & Hamburger */}
+            <div className="flex items-center gap-1.5 lg:hidden">
+              <div className="flex items-center p-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-bold">
+                <button
+                  onClick={() => setLang(lang === 'id' ? 'en' : 'id')}
+                  aria-label="Ganti Bahasa"
+                  className="px-2 py-1 rounded btn-theme-primary text-white"
+                >
+                  {lang.toUpperCase()}
+                </button>
+              </div>
+
               <button
                 onClick={toggleTheme}
                 aria-label="Toggle Theme"
                 className="p-2 rounded-xl text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 active:scale-95 transition-transform"
               >
-                {isDark ? <Sun className="w-5 h-5 text-amber-400" /> : <Moon className="w-5 h-5 text-slate-700" />}
+                {isDark ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-slate-700" />}
               </button>
 
               <button
@@ -232,7 +271,7 @@ export const Navbar = () => {
                     : 'text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700'
                 }`}
               >
-                {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+                {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
               </button>
             </div>
           </div>
@@ -248,9 +287,32 @@ export const Navbar = () => {
               transition={{ duration: 0.2, ease: "easeOut" }}
               className="lg:hidden glass-nav border-b border-slate-200/80 dark:border-white/10 px-5 pt-3 pb-6 shadow-2xl"
             >
+              {/* Language Switcher Row in Mobile Menu */}
+              <div className="flex items-center justify-between py-2 mb-1.5 border-b border-slate-200/60 dark:border-white/5">
+                <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">Bahasa / Language</span>
+                <div className="flex items-center gap-1 p-0.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-xs font-bold">
+                  <button
+                    onClick={() => setLang('id')}
+                    className={`px-2.5 py-1 rounded-lg transition-all ${
+                      lang === 'id' ? 'btn-theme-primary text-white shadow-xs' : 'text-slate-500 dark:text-slate-400'
+                    }`}
+                  >
+                    🇮🇩 ID
+                  </button>
+                  <button
+                    onClick={() => setLang('en')}
+                    className={`px-2.5 py-1 rounded-lg transition-all ${
+                      lang === 'en' ? 'btn-theme-primary text-white shadow-xs' : 'text-slate-500 dark:text-slate-400'
+                    }`}
+                  >
+                    🇬🇧 EN
+                  </button>
+                </div>
+              </div>
+
               {/* Color Accent Mini Row */}
               <div className="flex items-center justify-between py-2 mb-2 border-b border-slate-200/60 dark:border-white/5">
-                <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">Warna Aksen</span>
+                <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">{t.nav.themeColor}</span>
                 <div className="flex items-center gap-2">
                   {themes.map((t) => {
                     const isSelected = accent === t.id;

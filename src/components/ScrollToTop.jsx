@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 export const ScrollToTop = () => {
+  const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
 
@@ -41,7 +43,7 @@ export const ScrollToTop = () => {
             whileHover={{ scale: 1.08, y: -2 }}
             whileTap={{ scale: 0.92 }}
             onClick={scrollToTop}
-            aria-label="Kembali ke Atas"
+            aria-label={t.misc.backToTop}
             className="group relative flex items-center gap-2.5 px-3.5 py-2.5 rounded-full glass-card border border-slate-200/90 dark:border-white/10 shadow-xl hover:shadow-2xl text-slate-800 dark:text-white transition-all cursor-pointer"
           >
             {/* Circular Progress Ring with Arrow */}
@@ -71,7 +73,7 @@ export const ScrollToTop = () => {
 
             {/* Label Text for clarity */}
             <span className="text-xs font-bold tracking-tight pr-1 hidden sm:inline">
-              Ke Atas
+              {t.misc.backToTop}
             </span>
           </motion.button>
         </motion.div>

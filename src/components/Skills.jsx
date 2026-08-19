@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { skillCategories } from '../data/skills';
 import { TechIcon } from './TechIcons';
+import { useLanguage } from '../context/LanguageContext';
 
 const categoryIcons = {
   frontend: Code2,
@@ -20,6 +21,7 @@ const categoryIcons = {
 };
 
 export const Skills = () => {
+  const { t, lang } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('all');
 
   const filteredCategories = activeCategory === 'all' 
@@ -43,7 +45,7 @@ export const Skills = () => {
             className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 dark:bg-brand-500/20 text-brand-600 dark:text-brand-400 text-xs font-semibold uppercase tracking-wider mb-4 border border-brand-500/20"
           >
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Tech Stack & Capabilities</span>
+            <span>{t.skills.badge}</span>
           </motion.div>
 
           <motion.h2
@@ -53,7 +55,7 @@ export const Skills = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight"
           >
-            Keahlian & <span className="text-gradient">Teknologi</span>
+            {t.skills.heading}
           </motion.h2>
 
           <motion.p
@@ -63,7 +65,7 @@ export const Skills = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-4 text-base text-slate-600 dark:text-slate-400"
           >
-            Kombinasi teknologi modern yang saya gunakan untuk merancang dan mengembangkan aplikasi web yang cepat, responsif, dan mudah di-maintain.
+            {t.skills.subHeading}
           </motion.p>
 
           {/* Filter Pills */}
@@ -72,11 +74,11 @@ export const Skills = () => {
               onClick={() => setActiveCategory('all')}
               className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
                 activeCategory === 'all'
-                  ? 'bg-brand-600 text-white shadow-md shadow-brand-500/25'
+                  ? 'btn-theme-primary text-white shadow-md'
                   : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700'
               }`}
             >
-              Semua Kategori
+              {lang === 'id' ? 'Semua Kategori' : 'All Categories'}
             </button>
             {skillCategories.map(cat => (
               <button

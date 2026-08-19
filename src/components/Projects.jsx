@@ -11,8 +11,10 @@ import {
 } from 'lucide-react';
 import { projects, projectCategories } from '../data/projects';
 import { ProjectModal } from './ProjectModal';
+import { useLanguage } from '../context/LanguageContext';
 
 export const Projects = () => {
+  const { t, lang } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('All');
   const [selectedProject, setSelectedProject] = useState(null);
 
@@ -37,7 +39,7 @@ export const Projects = () => {
             className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 dark:bg-brand-500/20 text-brand-600 dark:text-brand-400 text-xs font-semibold uppercase tracking-wider mb-4 border border-brand-500/20"
           >
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Featured Portfolio</span>
+            <span>{t.projects.badge}</span>
           </motion.div>
 
           <motion.h2
@@ -47,7 +49,7 @@ export const Projects = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight"
           >
-            Proyek Pilihan <span className="text-gradient">Terbaik</span>
+            {t.projects.heading}
           </motion.h2>
 
           <motion.p
@@ -57,13 +59,16 @@ export const Projects = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-4 text-base text-slate-600 dark:text-slate-400"
           >
-            Eksplorasi aplikasi web nyata yang dirancang untuk menjawab kebutuhan bisnis, administrasi akademik, dan layanan publik.
+            {t.projects.subHeading}
           </motion.p>
 
           {/* Filter Categories */}
           <div className="mt-8 flex flex-wrap items-center justify-center gap-2">
             {projectCategories.map((category) => {
               const isActive = activeCategory === category;
+              const displayLabel = category === 'All' 
+                ? (lang === 'id' ? 'Semua Kategori' : 'All Categories') 
+                : category;
               return (
                 <button
                   key={category}
@@ -74,7 +79,7 @@ export const Projects = () => {
                       : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700'
                   }`}
                 >
-                  {category}
+                  {displayLabel}
                 </button>
               );
             })}

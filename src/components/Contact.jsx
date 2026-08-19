@@ -14,8 +14,10 @@ import {
   Clock
 } from 'lucide-react';
 import { profileData } from '../data/profile';
+import { useLanguage } from '../context/LanguageContext';
 
 export const Contact = () => {
+  const { t, lang } = useLanguage();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -71,7 +73,7 @@ export const Contact = () => {
             className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 dark:bg-brand-500/20 text-brand-600 dark:text-brand-400 text-xs font-semibold uppercase tracking-wider mb-4 border border-brand-500/20"
           >
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Get In Touch</span>
+            <span>{t.contact.badge}</span>
           </motion.div>
 
           <motion.h2
@@ -81,7 +83,7 @@ export const Contact = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight"
           >
-            Let's Work <span className="text-gradient">Together</span>
+            {t.contact.heading}
           </motion.h2>
 
           <motion.p
@@ -91,7 +93,7 @@ export const Contact = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-4 text-base text-slate-600 dark:text-slate-400"
           >
-            Punya tawaran pekerjaan, proyek website, atau ingin berdiskusi? Jangan ragu untuk menghubungi saya melalui formulir atau kontak langsung di bawah ini.
+            {t.contact.subHeading}
           </motion.p>
         </div>
 
@@ -113,14 +115,14 @@ export const Contact = () => {
                   <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
                 </span>
                 <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
-                  {profileData.contact.status}
+                  {t.contact.statusCardTitle}
                 </span>
               </div>
               <h3 className="mt-3 text-xl font-bold text-slate-900 dark:text-white">
-                Siap Berkolaborasi
+                {t.contact.statusAvailable}
               </h3>
               <p className="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Terbuka untuk posisi Web Developer (Full-time, Kontrak, Freelance) maupun kolaborasi proyek sistem informasi digital.
+                {t.contact.statusDesc}
               </p>
               <div className="mt-4 pt-4 border-t border-slate-200/80 dark:border-white/10 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
                 <MapPin className="w-4 h-4 text-brand-500" />
