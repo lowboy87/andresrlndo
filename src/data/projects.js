@@ -1,0 +1,400 @@
+export const projectCategories = [
+  "All",
+  "Government & GIS",
+  "Web App & SaaS",
+  "E-Commerce & POS",
+  "Health & Education"
+];
+
+export const projects = [
+  {
+    id: "pupr-irigasi-siak",
+    title: "Sistem Pemetaan & Rencana Terpadu Irigasi Rawa",
+    category: "Government & GIS",
+    categoryLabel: "Government System / GIS",
+    client: "Dinas PUPR Kabupaten Siak, Riau",
+    period: "Mei 2026 – Juli 2026",
+    tagline: "Sistem Pemetaan Monitoring Analisis & Rencana Terpadu Irigasi Rawa",
+    description: "Sistem pemetaan spasial dan monitoring terpadu daerah irigasi rawa untuk Dinas PUPR Kabupaten Siak guna mendukung analisis debit air, rencana pemeliharaan saluran, dan pengelolaan infrastruktur pertanian.",
+    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=800&auto=format&fit=crop",
+    techStack: ["Laravel", "PHP", "MySQL", "GIS Mapping", "JavaScript", "Bootstrap", "REST API"],
+    features: [
+      "Pemetaan Spasial Daerah Irigasi Rawa Kabupaten Siak",
+      "Monitoring Kondisi Saluran & Tanggul Secara Digital",
+      "Analisis Rencana Terpadu Pemeliharaan Infrastruktur",
+      "Laporan Rekapitulasi Data Spasial & Ekspor Dokumen",
+      "Panel Kontrol Admin & Hak Akses Surveyor Lapangan"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: true
+  },
+  {
+    id: "disdik-sarpras-siak",
+    title: "Sistem Digitalisasi Sarpras Sekolah Kab. Siak",
+    category: "Government & GIS",
+    categoryLabel: "Government / Education",
+    client: "Dinas Pendidikan Kabupaten Siak, Riau",
+    period: "Mei 2026 – Juli 2026",
+    tagline: "Digitalisasi Pelaporan, Monitoring & Tata Kelola Sarana Prasarana Sekolah",
+    description: "Sistem digitalisasi terpadu untuk pelaporan kondisi fisik gedung dan sarana prasarana sekolah di seluruh kecamatan Kabupaten Siak secara realtime, akuntabel, dan transparan.",
+    image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=800&auto=format&fit=crop",
+    techStack: ["Laravel", "PHP", "MySQL", "Tailwind CSS", "JavaScript", "REST API"],
+    features: [
+      "Pelaporan Kondisi Bangunan & Fasilitas Sekolah Realtime",
+      "Verifikasi Berjenjang oleh Tim Survey Dinas Pendidikan",
+      "Monitoring Status Prioritas dan Realisasi Bantuan Sarpras",
+      "Dashboard Statistik Kelayakan Fasilitas Pendidikan per Wilayah",
+      "Arsip Digital Dokumentasi Foto Kondisi Lapangan"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: true
+  },
+  {
+    id: "diskominfo-kinerja-sdm",
+    title: "SIM Kinerja SDM Diskominfo Pelalawan",
+    category: "Government & GIS",
+    categoryLabel: "Government Web App",
+    client: "Diskominfo Kabupaten Pelalawan, Riau",
+    period: "Juli 2026 – Juli 2026",
+    tagline: "Sistem Informasi Manajemen & Monitoring Kinerja Pegawai",
+    description: "Aplikasi web manajemen kinerja pegawai yang memudahkan penilaian capaian target kerja aparatur, pemantauan tugas harian, dan evaluasi berkala di lingkungan Diskominfo Kabupaten Pelalawan.",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP", "Laravel", "MySQL", "Bootstrap", "JavaScript", "REST API"],
+    features: [
+      "Manajemen Data Pegawai & Struktur Jabatan",
+      "Pengisian & Verifikasi Laporan Capaian Kinerja Harian/Bulanan",
+      "Perhitungan Indikator Kinerja Utama (IKU)",
+      "Role-Based Access Control (Staf, Kasubag, Kepala Dinas)",
+      "Cetak Rekapitulasi Laporan Penilaian Kinerja Terformat"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: true
+  },
+  {
+    id: "gis-ispa-tanah-merah",
+    title: "GIS Pemetaan Penyakit ISPA (NNA & Moran)",
+    category: "Health & Education",
+    categoryLabel: "Health GIS / Spatial Analysis",
+    client: "UPT Puskesmas Tanah Merah, Inhil",
+    period: "Juni 2026 – Juli 2026",
+    tagline: "Pemetaan Sebaran ISPA dengan Nearest Neighbor Analysis & Indeks Moran",
+    description: "Sistem Informasi Geografis epidemiologi yang menerapkan algoritma spasial Nearest Neighbor Analysis (NNA) dan Indeks Moran untuk mengidentifikasi pola klaster dan autokorelasi spasial penyebaran penyakit ISPA.",
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP", "MySQL", "GIS Spatial Math", "Leaflet JS", "Bootstrap", "JavaScript"],
+    features: [
+      "Pemetaan Titik Kasus Penderita ISPA berbasis Geospasial",
+      "Kalkulasi Otomatis Pola Sebaran dengan Nearest Neighbor Analysis",
+      "Analisis Autokorelasi Spasial Menggunakan Indeks Moran",
+      "Visualisasi Peta Zonasi Risiko Kerentanan Penyakit",
+      "Statistik Tren Kasus Bulanan dan Demografi Pasien"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: true
+  },
+  {
+    id: "gis-dbd-kuala-enok",
+    title: "GIS Monitoring Pemetaan Demam Berdarah (DBD)",
+    category: "Health & Education",
+    categoryLabel: "Health GIS",
+    client: "UPT Puskesmas Kuala Enok, Inhil",
+    period: "Juni 2026 – Juli 2026",
+    tagline: "Sistem Informasi Geografis Pemantauan & Pemetaan Kasus DBD",
+    description: "Aplikasi GIS monitoring persebaran kasus Demam Berdarah Dengue (DBD) untuk memetakan lokasi temuan jentik, deteksi dini potensi outbreak, dan evaluasi kegiatan fogging.",
+    image: "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP Native", "MySQL", "GIS Leaflet", "JavaScript", "HTML5", "CSS3"],
+    features: [
+      "Plotting Titik Persebaran Kasus Positif DBD",
+      "Pemetaan Wilayah Rawan Jentik & Radius Paparan",
+      "Dashboard Rekapitulasi Data Surveilans Puskesmas",
+      "Pelacakan Riwayat Penanganan & Tindakan Fogging",
+      "Laporan Grafik Insiden Penyakit Berkelanjutan"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: true
+  },
+  {
+    id: "fun-frozen-food-pos",
+    title: "POS Kasir Fun Frozen Food (PWA)",
+    category: "E-Commerce & POS",
+    categoryLabel: "POS & Progressive Web App",
+    client: "Fun Frozen Food Surabaya",
+    period: "Maret 2026 – April 2026",
+    tagline: "Aplikasi Kasir Modern Point of Sale Terintegrasi PWA",
+    description: "Sistem Point of Sale (POS) ritel frozen food berbasis web yang terintegrasi penuh dengan platform e-commerce, dilengkapi kapabilitas Progressive Web App (PWA) untuk transaksi kasir cepat dan offline-ready.",
+    image: "https://images.unsplash.com/photo-1556742049-0a67c5574f73?q=80&w=800&auto=format&fit=crop",
+    techStack: ["React.js", "PWA", "Node.js", "MySQL", "Tailwind CSS", "REST API"],
+    features: [
+      "Antarmuka Kasir POS Cepat dengan Scanner Barcode",
+      "Sinkronisasi Stok Realtime ke Website E-Commerce",
+      "Cetak Struk Transaksi Bluetooth / Thermal Printer",
+      "Dukungan Progressive Web App (Instalasi di Desktop/Tablet)",
+      "Laporan Omzet Penjualan, Profit Margin & Analitik Produk Terlaris"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: true
+  },
+  {
+    id: "afdal-gorden-sim",
+    title: "Sistem Informasi Manajemen Afdal Gorden",
+    category: "E-Commerce & POS",
+    categoryLabel: "Management & Sales System",
+    client: "Toko Afdal Gorden Pekanbaru (Tugas Akhir / Skripsi)",
+    period: "Juni 2025 – Juli 2025",
+    tagline: "Optimasi Layanan Penjualan Berbasis Web dengan Feature-Driven Development",
+    description: "Sistem informasi manajemen dan penjualan komprehensif yang dikembangkan dengan metodologi Feature-Driven Development (FDD) untuk mengotomatisasi pencatatan pesanan kustom, stok kain, dan pembukuan finansial toko.",
+    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP", "MySQL", "Bootstrap", "JavaScript", "FDD Framework"],
+    features: [
+      "Katalog Produk Gorden & Simulasi Biaya Ukuran Custom",
+      "Pencatatan Transaksi Penjualan & Pelunasan DP",
+      "Manajemen Stok Bahan Baku Kain & Aksesoris",
+      "Monitoring Status Pengerjaan Jahit & Pemasangan ke Pelanggan",
+      "Laporan Laba/Rugi & Rekapitulasi Keuangan Otomatis"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: true
+  },
+  {
+    id: "laptop-ecommerce-saas",
+    title: "Toko Laptop E-Commerce SaaS",
+    category: "E-Commerce & POS",
+    categoryLabel: "E-Commerce & SaaS",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Platform E-Commerce Berbasis Arsitektur PHP MVC Modern",
+    description: "Platform e-commerce katalog laptop dengan arsitektur PHP MVC, fitur perbandingan spesifikasi interaktif, sistem kalkulasi voucher diskon dinamis, dan dashboard admin komprehensif.",
+    image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP Native MVC", "MySQL", "JavaScript", "Tailwind CSS", "AJAX"],
+    features: [
+      "Fitur Filter Spesifikasi Canggih (Processor, RAM, VGA)",
+      "Komparasi Spesifikasi 2 Produk Secara Berdampingan",
+      "Sistem Voucher & Kupon Promo Diskon Dinamis",
+      "Shopping Cart & Multi-Step Checkout Flow",
+      "Dashboard Manajemen Pesanan & Analitik Penjualan"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "simbangizi-mbg",
+    title: "Simbangizi - Pengawasan MBG Sekolah",
+    category: "Health & Education",
+    categoryLabel: "Education & Health Web App",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Sistem Monitoring & Pengawasan Program Makan Bergizi Sekolah",
+    description: "Aplikasi transparansi dan akuntabilitas untuk memonitor distribusi menu, pemenuhan standar gizi, serta pelaporan penerimaan Program Makan Bergizi Gratis (MBG) di sekolah.",
+    image: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=800&auto=format&fit=crop",
+    techStack: ["Laravel", "React", "MySQL", "Tailwind CSS", "Chart.js"],
+    features: [
+      "Pencatatan Komposisi Kalori & Nutrisi Menu Harian",
+      "Verifikasi Penerimaan Makanan oleh Pihak Sekolah",
+      "Modul Pelaporan Umpan Balik Kualitas Makanan",
+      "Dashboard Pengawasan Ketercukupan Gizi Siswa",
+      "Transparansi Anggaran & Rekapitulasi Penyaluran"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "healthymom-baby",
+    title: "Healthymom & Baby Digital Platform",
+    category: "Health & Education",
+    categoryLabel: "Health Platform",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Platform Digital Pemantauan Kesehatan Ibu Hamil dan Bayi",
+    description: "Platform digital untuk pendampingan ibu hamil dan tumbuh kembang anak, mencakup jadwal imunisasi, kalkulator perkiraan persalinan, dan panduan nutrisi terpercaya.",
+    image: "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=800&auto=format&fit=crop",
+    techStack: ["React.js", "Node.js", "MySQL", "Tailwind CSS", "REST API"],
+    features: [
+      "Tracking Tahapan Kehamilan & Estimasi Kelahiran (HPL)",
+      "Buku KIA Digital & Pengingat Jadwal Imunisasi Balita",
+      "Pencatatan Kurva Pertumbuhan Berat & Tinggi Badan Bayi",
+      "Artikel Edukasi Kesehatan dari Tenaga Medis"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "e-absensi-ai-gps",
+    title: "E-Absensi AI & Koordinat GPS",
+    category: "Web App & SaaS",
+    categoryLabel: "AI & Geolocation System",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Sistem Presensi Digital Berbasis Face Recognition & Geofencing GPS",
+    description: "Sistem absensi digital cerdas yang memanfaatkan verifikasi wajah berbasis AI dan validasi radius koordinat GPS untuk mencegah kecurangan presensi karyawan atau mahasiswa.",
+    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop",
+    techStack: ["React.js", "PHP Laravel", "AI Face API", "Geolocation API", "MySQL"],
+    features: [
+      "Presensi Realtime dengan Deteksi Wajah AI (Liveness)",
+      "Validasi Radius Lokasi (Geofencing GPS)",
+      "Pengajuan Cuti, Izin Sakit, & Lembur Terintegrasi",
+      "Rekapitulasi Kehadiran & Kalkulasi Jam Kerja Otomatis",
+      "Panel HRD dengan Statistik Kehadiran Grafis"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "logitrack-truck",
+    title: "Logitrack - Sistem Manajemen Logistik Truk",
+    category: "Web App & SaaS",
+    categoryLabel: "Logistics Management",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Monitoring Operasional Truk & Distribusi Kargo",
+    description: "Aplikasi web manajemen armada logistik untuk memantau rute pengiriman, status muatan truk, riwayat konsumsi bahan bakar, dan penjadwalan perawatan kendaraan secara terpusat.",
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop",
+    techStack: ["Laravel", "MySQL", "Livewire", "Tailwind CSS", "Mapbox"],
+    features: [
+      "Manajemen Armada Truk, Pengemudi & Dokumen Kendaraan",
+      "Penjadwalan Surat Jalan & Rute Distribusi Kargo",
+      "Monitoring Status Pengiriman (On Route, Delivered)",
+      "Pencatatan Biaya Operasional & Bahan Bakar",
+      "Laporan Efisiensi Pengiriman per Periode"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "siparkir-qr",
+    title: "Siparkir - Monitoring Juru Parkir QR",
+    category: "Web App & SaaS",
+    categoryLabel: "Smart City / Utility",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Verifikasi Keaslian Juru Parkir Resmi via Scan QR Code",
+    description: "Sistem monitoring juru parkir resmi berbasis web untuk membantu masyarakat memverifikasi identitas legal juru parkir dan transparansi tarif retribusi melalui pemindaian QR Code.",
+    image: "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP", "MySQL", "QR Code Engine", "Bootstrap", "JavaScript"],
+    features: [
+      "Generate ID & QR Code Unik untuk Tiap Juru Parkir Resmi",
+      "Halaman Verifikasi Publik Cepat saat Scan QR",
+      "Peta Titik Lokasi Parkir Legal & Penetapan Tarif Resmi",
+      "Modul Pengaduan Pungutan Liar oleh Masyarakat",
+      "Dashboard Rekapitulasi Retribusi Parkir Daerah"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "wisata-bukittinggi",
+    title: "Wisata Bukittinggi - Platform Tiket Wisata",
+    category: "E-Commerce & POS",
+    categoryLabel: "Tourism & Booking Platform",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Portal Informasi Destinasi & Pemesanan E-Tiket Wisata",
+    description: "Platform digital pariwisata yang mempermudah wisatawan mengeksplorasi objek wisata di Kota Bukittinggi, Sumatera Barat, serta melakukan pemesanan e-tiket destinasi wisata secara praktis.",
+    image: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=800&auto=format&fit=crop",
+    techStack: ["Laravel", "MySQL", "Tailwind CSS", "JavaScript", "Midtrans Payment"],
+    features: [
+      "Katalog Destinasi Wisata dengan Ulasan & Galeri Foto",
+      "Pemesanan E-Tiket Masuk Wisata dengan QR Code",
+      "Integrasi Payment Gateway Pembayaran Digital",
+      "Panduan Rute & Fasilitas di Sekitar Lokasi Wisata"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "kopi-keliling-pos",
+    title: "Sistem Manajemen Usaha Kopi Keliling",
+    category: "E-Commerce & POS",
+    categoryLabel: "Business & Route Management",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Aplikasi Pengelolaan Pesanan, Keuangan & Rute Distribusi Kopi",
+    description: "Aplikasi web ringkas untuk membantu pelaku usaha kopi keliling mengelola pesanan harian, pencatatan kas masuk/keluar, dan pemetaan rute titik jualan yang strategis.",
+    image: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP", "MySQL", "Bootstrap", "Leaflet JS", "JavaScript"],
+    features: [
+      "Pencatatan Pesanan Kopi Cepat (Quick Order)",
+      "Buku Kas Harian & Rekapitulasi Laba Kotor/Bersih",
+      "Penjadwalan Rute Titik Mangkal Barista Keliling",
+      "Manajemen Stok Biji Kopi, Cup & Bahan Baku"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "koskampus-platform",
+    title: "Koskampus - Platform Pencarian Kos",
+    category: "Web App & SaaS",
+    categoryLabel: "Real Estate / Directory",
+    client: "Proyek Mandiri",
+    period: "Proyek Mandiri",
+    tagline: "Platform Pencarian Tempat Kos Terbaik di Sekitar Kampus",
+    description: "Website direktori dan pemesanan sewa kamar kos di sekitar kampus yang dilengkapi filter harga, fasilitas kamar, ulasan penghuni, serta kontak langsung ke pemilik kos.",
+    image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP", "CodeIgniter", "MySQL", "Bootstrap", "JavaScript"],
+    features: [
+      "Filter Pencarian Berdasarkan Jarak ke Kampus & Budget",
+      "Galeri Foto 360 Kamar & Detail Fasilitas Lengkap",
+      "Fitur Chat / Hubungi Pemilik Kos via WhatsApp",
+      "Panel Pemilik Kos untuk Kelola Status Kamar Kosong"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "biro-perekonomian-portal",
+    title: "Website Portal Biro Perekonomian Prov. Riau",
+    category: "Government & GIS",
+    categoryLabel: "Government Web Portal",
+    client: "Kantor Gubernur Riau (Biro Perekonomian Setda)",
+    period: "Agustus 2024 – September 2024",
+    tagline: "Redesain Website Profil Instansi & Portal Berita Publik",
+    description: "Proyek redesain website resmi Biro Perekonomian Provinsi Riau untuk meningkatkan tampilan modern, kecepatan akses, dan kemudahan penyampaian informasi berita ekonomi kepada publik.",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP", "MySQL", "Bootstrap 5", "JavaScript", "Figma Design"],
+    features: [
+      "Desain Antarmuka Modern & Responsif Standar Portal Pemerintah",
+      "Publikasi Berita, Agenda & Dokumen Laporan Kinerja",
+      "Struktur Menu Terorganisir untuk Kemudahan Informasi Publik",
+      "Optimalisasi Kecepatan Akses & Keamanan Sistem Web"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  },
+  {
+    id: "alga-group-solusi",
+    title: "Alga Group & SIM Penjualan Alga Riau Jaya",
+    category: "E-Commerce & POS",
+    categoryLabel: "Company Profile & Sales SIM",
+    client: "Alga Group / Alga Riau Jaya",
+    period: "Proyek Klien",
+    tagline: "Company Profile & Sistem Manajemen Penjualan Solusi Otomotif",
+    description: "Website profil perusahaan dan katalog online otomotif yang terintegrasi dengan sistem informasi manajemen penjualan, pelacakan performa sales person, dan inventory produk sparepart.",
+    image: "https://images.unsplash.com/photo-1486006920555-c77dce18193b?q=80&w=800&auto=format&fit=crop",
+    techStack: ["PHP", "MySQL", "Bootstrap", "JavaScript", "HTML5/CSS3"],
+    features: [
+      "Website Company Profile & Katalog Solusi Otomotif",
+      "Sistem Manajemen Penjualan & Transaksi Klien",
+      "Pelacakan Kinerja Sales & Komisi Penjualan",
+      "Manajemen Stok Produk & Kategori Layanan"
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/andresarlindo",
+    featured: false
+  }
+];
