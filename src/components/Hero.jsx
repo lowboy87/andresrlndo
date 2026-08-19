@@ -18,6 +18,7 @@ import { profileData } from '../data/profile';
 
 const typingTitles = [
   "Fullstack Web Developer & IT Specialist",
+  "Mobile Software Developer & Informatics Engineering Graduate",
   "React & Laravel Developer",
   "S1 Teknik Informatika (USTI Pekanbaru)",
   "GIS & Web Application Developer"
