@@ -286,11 +286,11 @@ export const Hero = () => {
                 </div>
               </motion.div>
 
-              {/* Floating Badge 2: React + Laravel (Top-Right) */}
+              {/* Floating Badge 2: React + Laravel (Top-Right Lowered) */}
               <motion.div
                 animate={{ y: [0, 7, 0] }}
                 transition={{ duration: 4.6, repeat: Infinity, ease: 'easeInOut' }}
-                className="flex absolute -top-5 sm:-top-7 -right-2 sm:-right-6 items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20 backdrop-blur-md"
+                className="flex absolute top-12 sm:top-14 -right-2 sm:-right-8 items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20 backdrop-blur-md"
               >
                 <div className="p-1.5 sm:p-2 rounded-lg bg-cyan-500/15 text-cyan-500 flex-shrink-0">
                   <Code className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
@@ -300,6 +300,7 @@ export const Hero = () => {
                   <p className="text-[9px] sm:text-[10px] text-slate-500 dark:text-slate-400 leading-tight">{t.hero.reactLaravelSub}</p>
                 </div>
               </motion.div>
+
 
               {/* Floating Badge 3: GIS & Spatial Web (Bottom-Left) */}
               <motion.div
