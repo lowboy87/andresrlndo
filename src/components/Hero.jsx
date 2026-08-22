@@ -11,9 +11,13 @@ import {
   Terminal, 
   Layers, 
   Code,
+  Brain,
+  BarChart3,
+  Globe,
   CheckCircle2,
   FileDown
 } from 'lucide-react';
+
 import { profileData } from '../data/profile';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -322,33 +326,78 @@ export const Hero = () => {
                 </div>
               </div>
 
-              {/* Floating Floating Accent Badge */}
+              {/* Floating Badge 1: Web Architecture (Bottom-Left) */}
               <motion.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
-                className="hidden sm:flex absolute -bottom-6 -left-6 items-center gap-3 p-3.5 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10"
+                animate={{ y: [0, -7, 0] }}
+                transition={{ duration: 4.2, repeat: Infinity, ease: 'easeInOut' }}
+                className="hidden sm:flex absolute -bottom-7 -left-8 items-center gap-3 p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20"
               >
                 <div className="p-2 rounded-lg bg-brand-500/15 text-brand-500">
-                  <Layers className="w-5 h-5" />
+                  <Layers className="w-4 h-4" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold text-slate-900 dark:text-white">Web Architecture</p>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400">Full-Stack Capability</p>
+                  <p className="text-xs font-bold text-slate-900 dark:text-white">{t.hero.webArch}</p>
+                  <p className="text-[10px] text-slate-500 dark:text-slate-400">{t.hero.webArchSub}</p>
                 </div>
               </motion.div>
 
-              {/* Floating Floating Tech Badge */}
+              {/* Floating Badge 2: React + Laravel (Top-Right) */}
               <motion.div
                 animate={{ y: [0, 8, 0] }}
-                transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
-                className="hidden sm:flex absolute -top-6 -right-6 items-center gap-3 p-3.5 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10"
+                transition={{ duration: 4.6, repeat: Infinity, ease: 'easeInOut' }}
+                className="hidden sm:flex absolute -top-7 -right-6 items-center gap-3 p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20"
               >
                 <div className="p-2 rounded-lg bg-cyan-500/15 text-cyan-500">
-                  <Code className="w-5 h-5" />
+                  <Code className="w-4 h-4" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold text-slate-900 dark:text-white">React + Laravel</p>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400">Modern Web Solutions</p>
+                  <p className="text-xs font-bold text-slate-900 dark:text-white">{t.hero.reactLaravel}</p>
+                  <p className="text-[10px] text-slate-500 dark:text-slate-400">{t.hero.reactLaravelSub}</p>
+                </div>
+              </motion.div>
+
+              {/* Floating Badge 3: Machine Learning (Top-Left) */}
+              <motion.div
+                animate={{ y: [0, -6, 0] }}
+                transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
+                className="hidden sm:flex absolute -top-7 -left-6 items-center gap-3 p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20"
+              >
+                <div className="p-2 rounded-lg bg-purple-500/15 text-purple-500">
+                  <Brain className="w-4 h-4" />
+                </div>
+                <div>
+                  <p className="text-xs font-bold text-slate-900 dark:text-white">{t.hero.machineLearning}</p>
+                  <p className="text-[10px] text-slate-500 dark:text-slate-400">{t.hero.machineLearningSub}</p>
+                </div>
+              </motion.div>
+
+              {/* Floating Badge 4: Data Science (Bottom-Right) */}
+              <motion.div
+                animate={{ y: [0, 7, 0] }}
+                transition={{ duration: 4.8, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
+                className="hidden sm:flex absolute -bottom-7 -right-8 items-center gap-3 p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20"
+              >
+                <div className="p-2 rounded-lg bg-amber-500/15 text-amber-500">
+                  <BarChart3 className="w-4 h-4" />
+                </div>
+                <div>
+                  <p className="text-xs font-bold text-slate-900 dark:text-white">{t.hero.dataScience}</p>
+                  <p className="text-[10px] text-slate-500 dark:text-slate-400">{t.hero.dataScienceSub}</p>
+                </div>
+              </motion.div>
+
+              {/* Floating Badge 5: GIS & Spatial Web (Right Center) */}
+              <motion.div
+                animate={{ x: [0, 5, 0], y: [0, -4, 0] }}
+                transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut', delay: 1.5 }}
+                className="hidden md:flex absolute top-1/2 -right-12 -translate-y-1/2 items-center gap-3 p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20"
+              >
+                <div className="p-2 rounded-lg bg-emerald-500/15 text-emerald-500">
+                  <Globe className="w-4 h-4" />
+                </div>
+                <div>
+                  <p className="text-xs font-bold text-slate-900 dark:text-white">{t.hero.gisSpatial}</p>
+                  <p className="text-[10px] text-slate-500 dark:text-slate-400">{t.hero.gisSpatialSub}</p>
                 </div>
               </motion.div>
 
@@ -360,3 +409,4 @@ export const Hero = () => {
     </section>
   );
 };
+

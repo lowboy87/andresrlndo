@@ -35,8 +35,15 @@ export const translations = {
       webArch: "Web Architecture",
       webArchSub: "Full-Stack Capability",
       reactLaravel: "React + Laravel",
-      reactLaravelSub: "Modern Web Solutions"
+      reactLaravelSub: "Modern Web Solutions",
+      machineLearning: "Machine Learning",
+      machineLearningSub: "AI & Intelligent Models",
+      dataScience: "Data Science",
+      dataScienceSub: "Analytics & Data Insights",
+      gisSpatial: "GIS & Spatial Web",
+      gisSpatialSub: "Sistem Pemetaan Interaktif"
     },
+
     about: {
       badge: "About Me",
       heading: "Mengenal Lebih Dekat",
@@ -187,8 +194,15 @@ export const translations = {
       webArch: "Web Architecture",
       webArchSub: "Full-Stack Capability",
       reactLaravel: "React + Laravel",
-      reactLaravelSub: "Modern Web Solutions"
+      reactLaravelSub: "Modern Web Solutions",
+      machineLearning: "Machine Learning",
+      machineLearningSub: "AI & Predictive Models",
+      dataScience: "Data Science",
+      dataScienceSub: "Analytics & Data Insights",
+      gisSpatial: "GIS & Spatial Web",
+      gisSpatialSub: "Interactive Spatial Mapping"
     },
+
     about: {
       badge: "About Me",
       heading: "Getting to Know",
