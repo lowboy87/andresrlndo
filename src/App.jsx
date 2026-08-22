@@ -11,12 +11,16 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { ThemeSwitcher } from './components/ThemeSwitcher';
 import { ScrollToTop } from './components/ScrollToTop';
+import { ParticleBackground } from './components/ParticleBackground';
 
 export const App = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-dark-bg dark:text-slate-100 transition-colors duration-300">
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-dark-bg dark:text-slate-100 transition-colors duration-300 relative">
+      {/* Interactive Antigravity Particle Canvas */}
+      <ParticleBackground />
+      
       <Navbar />
-      <main className="flex-grow">
+      <main className="flex-grow relative z-10">
         <Hero />
         <About />
         <Skills />
@@ -34,3 +38,4 @@ export const App = () => {
 };
 
 export default App;
+
