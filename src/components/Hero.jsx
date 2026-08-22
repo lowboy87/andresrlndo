@@ -271,11 +271,11 @@ export const Hero = () => {
               </div>
 
 
-              {/* Floating Badge 1: Web Architecture (Top-Left) */}
+              {/* Floating Badge 1: Web Architecture (Top-Left Lowered) */}
               <motion.div
                 animate={{ y: [0, -6, 0] }}
                 transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 0.2 }}
-                className="flex absolute -top-5 sm:-top-7 -left-2 sm:-left-6 items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20 backdrop-blur-md"
+                className="flex absolute top-12 sm:top-14 -left-2 sm:-left-8 items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl glass-card shadow-xl border border-slate-200 dark:border-white/10 z-20 backdrop-blur-md"
               >
                 <div className="p-1.5 sm:p-2 rounded-lg bg-brand-500/15 text-brand-500 flex-shrink-0">
                   <Layers className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
@@ -285,6 +285,7 @@ export const Hero = () => {
                   <p className="text-[9px] sm:text-[10px] text-slate-500 dark:text-slate-400 leading-tight">{t.hero.webArchSub}</p>
                 </div>
               </motion.div>
+
 
               {/* Floating Badge 2: React + Laravel (Top-Right Lowered) */}
               <motion.div
