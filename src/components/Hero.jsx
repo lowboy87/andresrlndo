@@ -237,18 +237,20 @@ export const Hero = () => {
                   </span>
                 </div>
 
-                {/* Photo Image Container */}
-                <div className="relative h-[390px] sm:h-[450px] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
+                {/* Photo Image Container with exact 894x1280 aspect ratio */}
+                <div className="relative w-full aspect-[894/1280] max-h-[530px] overflow-hidden bg-slate-100 dark:bg-slate-900">
                   <img
                     src="/image/foto_andre.jpeg"
                     alt="Andre Sarlindo"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                    style={{ objectPosition: '50% 10%' }}
+                    width={894}
+                    height={1280}
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="eager"
                   />
                   
                   {/* Bottom Gradient Shade for rich contrast */}
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent pointer-events-none" />
+
 
 
                   {/* Name and Title floating bottom bar */}
