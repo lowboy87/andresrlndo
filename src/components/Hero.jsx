@@ -402,6 +402,59 @@ export const Hero = () => {
               </motion.div>
 
             </motion.div>
+
+            {/* Mobile Responsive Badges Deck (Visible on mobile screens < 640px) */}
+            <div className="flex sm:hidden flex-wrap items-center justify-center gap-2.5 mt-5">
+              <div className="flex items-center gap-2 p-2 px-3 rounded-xl glass-card border border-slate-200 dark:border-white/10 shadow-sm">
+                <div className="p-1.5 rounded-lg bg-purple-500/15 text-purple-500">
+                  <Brain className="w-3.5 h-3.5" />
+                </div>
+                <div className="text-left">
+                  <p className="text-xs font-bold text-slate-900 dark:text-white leading-tight">{t.hero.machineLearning}</p>
+                  <p className="text-[9px] text-slate-500 dark:text-slate-400 leading-tight">{t.hero.machineLearningSub}</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2 p-2 px-3 rounded-xl glass-card border border-slate-200 dark:border-white/10 shadow-sm">
+                <div className="p-1.5 rounded-lg bg-cyan-500/15 text-cyan-500">
+                  <Code className="w-3.5 h-3.5" />
+                </div>
+                <div className="text-left">
+                  <p className="text-xs font-bold text-slate-900 dark:text-white leading-tight">{t.hero.reactLaravel}</p>
+                  <p className="text-[9px] text-slate-500 dark:text-slate-400 leading-tight">{t.hero.reactLaravelSub}</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2 p-2 px-3 rounded-xl glass-card border border-slate-200 dark:border-white/10 shadow-sm">
+                <div className="p-1.5 rounded-lg bg-brand-500/15 text-brand-500">
+                  <Layers className="w-3.5 h-3.5" />
+                </div>
+                <div className="text-left">
+                  <p className="text-xs font-bold text-slate-900 dark:text-white leading-tight">{t.hero.webArch}</p>
+                  <p className="text-[9px] text-slate-500 dark:text-slate-400 leading-tight">{t.hero.webArchSub}</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2 p-2 px-3 rounded-xl glass-card border border-slate-200 dark:border-white/10 shadow-sm">
+                <div className="p-1.5 rounded-lg bg-amber-500/15 text-amber-500">
+                  <BarChart3 className="w-3.5 h-3.5" />
+                </div>
+                <div className="text-left">
+                  <p className="text-xs font-bold text-slate-900 dark:text-white leading-tight">{t.hero.dataScience}</p>
+                  <p className="text-[9px] text-slate-500 dark:text-slate-400 leading-tight">{t.hero.dataScienceSub}</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2 p-2 px-3 rounded-xl glass-card border border-slate-200 dark:border-white/10 shadow-sm">
+                <div className="p-1.5 rounded-lg bg-emerald-500/15 text-emerald-500">
+                  <Globe className="w-3.5 h-3.5" />
+                </div>
+                <div className="text-left">
+                  <p className="text-xs font-bold text-slate-900 dark:text-white leading-tight">{t.hero.gisSpatial}</p>
+                  <p className="text-[9px] text-slate-500 dark:text-slate-400 leading-tight">{t.hero.gisSpatialSub}</p>
+                </div>
+              </div>
+            </div>
           </div>
 
         </div>
@@ -409,4 +462,5 @@ export const Hero = () => {
     </section>
   );
 };
+
 
