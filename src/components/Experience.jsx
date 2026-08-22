@@ -199,12 +199,13 @@ export const Experience = () => {
                         {exp.techStack.map((tech) => (
                           <span
                             key={tech}
-                            className="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-slate-100 dark:bg-slate-850 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700/60"
+                            className="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shadow-xs"
                           >
                             {tech}
                           </span>
                         ))}
                       </div>
+
 
                     </motion.div>
                   </motion.div>
