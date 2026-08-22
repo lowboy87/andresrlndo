@@ -217,7 +217,7 @@ export const Hero = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.25 }}
-              className="relative mx-auto max-w-sm sm:max-w-md lg:max-w-none"
+              className="relative mx-auto max-w-sm sm:max-w-md lg:max-w-none -mt-3 sm:-mt-6 lg:-mt-10"
             >
               {/* Card Container with Glassmorphism & Photo Showcase */}
               <div className="relative rounded-3xl glass-card overflow-hidden shadow-2xl shadow-brand-500/15 border border-slate-200/90 dark:border-white/10 group">
@@ -238,16 +238,18 @@ export const Hero = () => {
                 </div>
 
                 {/* Photo Image Container */}
-                <div className="relative h-[380px] sm:h-[430px] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
+                <div className="relative h-[390px] sm:h-[450px] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
                   <img
                     src="/image/foto_andre.jpeg"
                     alt="Andre Sarlindo"
-                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                    style={{ objectPosition: '50% 10%' }}
                     loading="eager"
                   />
                   
                   {/* Bottom Gradient Shade for rich contrast */}
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent pointer-events-none" />
+
 
                   {/* Name and Title floating bottom bar */}
                   <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 p-3 rounded-2xl glass-card border border-white/20 dark:border-white/10 backdrop-blur-md flex items-center justify-between">
