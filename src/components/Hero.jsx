@@ -211,120 +211,61 @@ export const Hero = () => {
             </motion.div>
           </div>
 
-          {/* Right Column: Developer Code & Showcase Card */}
+          {/* Right Column: Developer Photo & Showcase Card */}
           <div className="lg:col-span-5 relative">
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.25 }}
-              className="relative mx-auto max-w-lg lg:max-w-none"
+              className="relative mx-auto max-w-sm sm:max-w-md lg:max-w-none"
             >
-              {/* Card Container with Glassmorphism & Shadow */}
-              <div className="relative rounded-2xl glass-card overflow-hidden shadow-2xl shadow-brand-500/10 border border-slate-200 dark:border-white/10">
-                {/* Code Window Header */}
-                <div className="flex items-center justify-between px-4 py-3 bg-slate-200/70 dark:bg-slate-800/80 border-b border-slate-300/60 dark:border-white/5">
+              {/* Card Container with Glassmorphism & Photo Showcase */}
+              <div className="relative rounded-3xl glass-card overflow-hidden shadow-2xl shadow-brand-500/15 border border-slate-200/90 dark:border-white/10 group">
+                {/* Photo Window Header Bar */}
+                <div className="flex items-center justify-between px-4 sm:px-5 py-3 bg-slate-200/70 dark:bg-slate-800/80 border-b border-slate-300/60 dark:border-white/5 backdrop-blur-md">
                   <div className="flex items-center gap-2">
                     <div className="w-3 h-3 rounded-full bg-rose-500/90"></div>
                     <div className="w-3 h-3 rounded-full bg-amber-500/90"></div>
                     <div className="w-3 h-3 rounded-full bg-emerald-500/90"></div>
                   </div>
-                  <div className="flex items-center gap-1.5 text-xs font-mono text-slate-500 dark:text-slate-400">
-                    <Terminal className="w-3.5 h-3.5 text-brand-500" />
-                    <span>DeveloperProfile.js</span>
+                  <div className="flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-200">
+                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                    <span>Andre Sarlindo, S.Kom</span>
                   </div>
-                  <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-brand-500/10 text-brand-500 dark:text-brand-400 font-semibold">
-                    UTF-8
+                  <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-brand-500/10 text-brand-600 dark:text-brand-400 font-bold uppercase tracking-wider">
+                    PRO
                   </span>
                 </div>
 
-                {/* Code Body */}
-                <div className="p-5 sm:p-6 font-mono text-xs sm:text-sm leading-relaxed overflow-x-auto text-slate-800 dark:text-slate-200 bg-white/40 dark:bg-[#0c1220]/70">
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">01</span>
-                    <p>
-                      <span className="text-purple-600 dark:text-purple-400 font-semibold">const</span>{' '}
-                      <span className="text-blue-600 dark:text-blue-400">developer</span> = &#123;
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">02</span>
-                    <p className="pl-4">
-                      <span className="text-slate-600 dark:text-slate-400">name:</span>{' '}
-                      <span className="text-emerald-600 dark:text-emerald-400">'{profileData.name}'</span>,
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">03</span>
-                    <p className="pl-4">
-                      <span className="text-slate-600 dark:text-slate-400">education:</span> &#123;
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">04</span>
-                    <p className="pl-8">
-                      <span className="text-slate-600 dark:text-slate-400">degree:</span>{' '}
-                      <span className="text-emerald-600 dark:text-emerald-400">'S1 Teknik Informatika'</span>,
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">05</span>
-                    <p className="pl-8">
-                      <span className="text-slate-600 dark:text-slate-400">university:</span>{' '}
-                      <span className="text-emerald-600 dark:text-emerald-400">'USTI'</span>,
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">06</span>
-                    <p className="pl-8">
-                      <span className="text-slate-600 dark:text-slate-400">gpa:</span>{' '}
-                      <span className="text-amber-600 dark:text-amber-400 font-bold">{profileData.education.gpa.split(' ')[0]}</span>
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">07</span>
-                    <p className="pl-4">&#125;,</p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">08</span>
-                    <p className="pl-4">
-                      <span className="text-slate-600 dark:text-slate-400">coreStack:</span> [
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">09</span>
-                    <p className="pl-8 text-cyan-600 dark:text-cyan-400">
-                      'Laravel', 'PHP', 'React', 'Next.js', 'MySQL', 'REST API', 'GIS'
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">10</span>
-                    <p className="pl-4">],</p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">11</span>
-                    <p className="pl-4">
-                      <span className="text-slate-600 dark:text-slate-400">readyToWork:</span>{' '}
-                      <span className="text-indigo-600 dark:text-indigo-400 font-bold">true</span>
-                    </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <span className="text-slate-400 select-none">12</span>
-                    <p>&#125;;</p>
-                  </div>
-                </div>
+                {/* Photo Image Container */}
+                <div className="relative h-[380px] sm:h-[430px] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
+                  <img
+                    src="/image/foto_andre.jpeg"
+                    alt="Andre Sarlindo"
+                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+                    loading="eager"
+                  />
+                  
+                  {/* Bottom Gradient Shade for rich contrast */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent pointer-events-none" />
 
-                {/* Card Footer Features */}
-                <div className="p-4 bg-slate-100/80 dark:bg-slate-900/80 border-t border-slate-200 dark:border-white/5 grid grid-cols-2 gap-3 text-xs">
-                  <div className="flex items-center gap-2 text-slate-700 dark:text-slate-300">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                    <span>Clean Code & Modular</span>
-                  </div>
-                  <div className="flex items-center gap-2 text-slate-700 dark:text-slate-300">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                    <span>Responsive UI / UX</span>
+                  {/* Name and Title floating bottom bar */}
+                  <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 p-3 rounded-2xl glass-card border border-white/20 dark:border-white/10 backdrop-blur-md flex items-center justify-between">
+                    <div>
+                      <h3 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
+                        {profileData.name}
+                      </h3>
+                      <p className="text-[10px] sm:text-xs text-brand-600 dark:text-brand-400 font-semibold mt-0.5">
+                        Fullstack Web Developer & S1 Teknik Informatika
+                      </p>
+                    </div>
+                    <span className="hidden sm:inline-flex px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">
+                      Open to Work
+                    </span>
                   </div>
                 </div>
               </div>
+
 
               {/* Floating Badge 1: Web Architecture (Top-Left) */}
               <motion.div

@@ -1,8 +1,10 @@
 export const profileData = {
   name: "Andre Sarlindo",
   shortName: "Andre",
+  avatar: "/image/foto_andre.jpeg",
   title: "Fullstack Web & Mobile Software Developer & Informatics Engineering Graduate",
   badge: "Available For Opportunities",
+
   education: {
     university: "Universitas Sains dan Teknologi Indonesia (USTI)",
     location: "Pekanbaru, Riau",
