@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Sparkles, 
   ExternalLink, 
-  Github, 
   Eye, 
   Layers, 
   FolderCheck,
@@ -105,25 +104,36 @@ export const Projects = () => {
               >
                 <div>
                   {/* Thumbnail Container */}
-                  <div className="relative h-60 w-full overflow-hidden bg-slate-800">
+                  <div 
+                    onClick={() => setSelectedProject(project)}
+                    className="relative h-64 sm:h-72 w-full overflow-hidden bg-slate-950 cursor-pointer"
+                  >
                     <img
                       src={project.image}
                       alt={project.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
                     
-                    {/* Category Badge */}
-                    <div className="absolute top-4 left-4">
-                      <span className="px-3 py-1 rounded-full text-xs font-semibold bg-slate-900/80 backdrop-blur-md text-white border border-white/10">
+                    {/* Category Badge & Multiple Images Indicator */}
+                    <div className="absolute top-4 left-4 flex items-center gap-1.5">
+                      <span className="px-3 py-1 rounded-full text-xs font-semibold bg-slate-900/90 backdrop-blur-md text-white border border-white/10 shadow-sm">
                         {project.categoryLabel}
                       </span>
+                      {project.images && project.images.length > 1 && (
+                        <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-brand-600/90 backdrop-blur-md text-white shadow-sm">
+                          {project.images.length} Foto
+                        </span>
+                      )}
                     </div>
 
                     {/* Quick Preview Button Overlay */}
                     <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                       <button
-                        onClick={() => setSelectedProject(project)}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSelectedProject(project);
+                        }}
                         aria-label={`Lihat detail ${project.title}`}
                         className="p-2.5 rounded-full bg-brand-600 text-white shadow-lg shadow-brand-500/40 hover:bg-brand-500 transition-colors"
                       >
@@ -194,32 +204,20 @@ export const Projects = () => {
                     <Eye className="w-3.5 h-3.5" />
                   </button>
 
-                  <div className="flex items-center gap-2">
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label="Lihat Source Code di GitHub"
-                      className="p-2 rounded-xl text-slate-600 dark:text-slate-300 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 transition-colors"
-                    >
-                      <Github className="w-4 h-4" />
-                    </a>
-
-                    <a
-                      href={project.liveUrl}
-                      onClick={(e) => {
-                        if (project.liveUrl === '#') {
-                          e.preventDefault();
-                          setSelectedProject(project);
-                        }
-                      }}
-                      aria-label="Lihat Live Demo"
-                      className="px-3.5 py-2 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 shadow-md shadow-brand-500/20 flex items-center gap-1.5 transition-all"
-                    >
-                      <span>Live Demo</span>
-                      <ExternalLink className="w-3.5 h-3.5" />
-                    </a>
-                  </div>
+                  <a
+                    href={project.liveUrl}
+                    onClick={(e) => {
+                      if (project.liveUrl === '#') {
+                        e.preventDefault();
+                        setSelectedProject(project);
+                      }
+                    }}
+                    aria-label="Lihat Live Demo"
+                    className="px-4 py-2 rounded-xl text-xs font-semibold text-white btn-theme-primary shadow-md flex items-center gap-1.5 transition-all"
+                  >
+                    <span>Live Demo</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
                 </div>
 
               </motion.article>

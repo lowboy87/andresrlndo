@@ -73,8 +73,8 @@ export const translations = {
       concentrationLabel: "Konsentrasi: Mobile Software Developer",
       ctaTitle: "Mari Berkolaborasi",
       ctaSubtitle: "Siap Berkontribusi di Tim Anda",
-      ctaDesc: "Unduh berkas CV resmi saya untuk informasi kualifikasi lengkap atau hubungi langsung via WhatsApp / Email.",
-      ctaDownload: "Unduh CV (PDF)",
+      ctaDesc: "Tertarik berkolaborasi atau memiliki proyek yang ingin dikembangkan bersama? Mari diskusikan kebutuhan Anda secara langsung.",
+      ctaProjects: "Lihat Proyek",
       ctaContact: "Hubungi Saya"
     },
     skills: {
@@ -107,7 +107,7 @@ export const translations = {
       heading: "Sertifikasi & Organisasi",
       subHeading: "Kualifikasi kompetensi resmi, lisensi profesi, dan pengalaman kepemimpinan dalam organisasi kemahasiswaan.",
       certTitle: "Sertifikasi & Lisensi Resmi",
-      certSub: "Sertifikat terdaftar dalam CV",
+      certSub: "Sertifikat Kompetensi & Pelatihan Terverifikasi",
       orgTitle: "Pengalaman Organisasi Kampus",
       orgSub: "Badan Legislatif Mahasiswa (BLM)",
       cvBannerTitle: "Ingin Meninjau Riwayat Lengkap?",
@@ -232,8 +232,8 @@ export const translations = {
       concentrationLabel: "Concentration: Mobile Software Developer",
       ctaTitle: "Let's Collaborate",
       ctaSubtitle: "Ready to Contribute to Your Team",
-      ctaDesc: "Download my official CV document for complete qualifications or contact me directly via WhatsApp / Email.",
-      ctaDownload: "Download CV (PDF)",
+      ctaDesc: "Interested in collaborating or have a project to build together? Let's discuss your goals directly.",
+      ctaProjects: "View Projects",
       ctaContact: "Get in Touch"
     },
     skills: {
@@ -266,7 +266,7 @@ export const translations = {
       heading: "Certifications & Organizations",
       subHeading: "Official competence certificates, professional licenses, and campus student government leadership experience.",
       certTitle: "Official Certifications & Licenses",
-      certSub: "Certificates verified in CV",
+      certSub: "Verified Competency & Course Certificates",
       orgTitle: "Student Organization Experience",
       orgSub: "Student Legislative Board (BLM)",
       cvBannerTitle: "Looking for Complete Detailed Background?",

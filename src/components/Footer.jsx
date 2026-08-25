@@ -4,7 +4,6 @@ import {
   ArrowUp, 
   Github, 
   Linkedin, 
-  MessageCircle, 
   Mail, 
   Heart 
 } from 'lucide-react';
@@ -99,15 +98,6 @@ export const Footer = () => {
                 className="p-2.5 rounded-xl bg-slate-800 hover:bg-brand-600 text-slate-300 hover:text-white transition-all duration-200"
               >
                 <Linkedin className="w-4 h-4" />
-              </a>
-              <a
-                href={profileData.socials.whatsapp}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="WhatsApp"
-                className="p-2.5 rounded-xl bg-slate-800 hover:bg-emerald-600 text-slate-300 hover:text-white transition-all duration-200"
-              >
-                <MessageCircle className="w-4 h-4" />
               </a>
               <a
                 href={profileData.socials.email}

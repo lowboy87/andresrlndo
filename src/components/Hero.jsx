@@ -6,7 +6,6 @@ import {
   Github, 
   Linkedin, 
   Mail, 
-  MessageCircle, 
   Sparkles, 
   Terminal, 
   Layers, 
@@ -14,8 +13,7 @@ import {
   Brain,
   BarChart3,
   Globe,
-  CheckCircle2,
-  FileDown
+  CheckCircle2
 } from 'lucide-react';
 
 import { profileData } from '../data/profile';
@@ -135,29 +133,18 @@ export const Hero = () => {
               className="mt-8 flex flex-wrap gap-3.5 w-full sm:w-auto"
             >
               <a
-                href={profileData.contact.cvUrl}
-                download="CV-ANDRE SARLINDO.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="group px-6 py-3.5 rounded-xl font-semibold btn-theme-primary flex items-center justify-center gap-2"
-              >
-                <FileDown className="w-4 h-4 group-hover:-translate-y-0.5 transition-transform" />
-                <span>{t.hero.downloadCv}</span>
-              </a>
-
-              <a
                 href="#projects"
-                className="px-6 py-3.5 rounded-xl font-semibold text-slate-800 dark:text-slate-200 bg-white/80 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700/80 shadow-md hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 flex items-center justify-center gap-2"
+                className="px-6 py-3.5 rounded-xl font-semibold btn-theme-primary shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 flex items-center justify-center gap-2"
               >
                 <span>{t.hero.viewProjects}</span>
-                <ArrowRight className="w-4 h-4 text-brand-500" />
+                <ArrowRight className="w-4 h-4" />
               </a>
 
               <a
                 href="#contact"
-                className="px-5 py-3.5 rounded-xl font-semibold text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-brand-500/5 transition-all duration-200 flex items-center justify-center gap-2"
+                className="px-6 py-3.5 rounded-xl font-semibold text-slate-800 dark:text-slate-200 bg-white/80 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700/80 shadow-md hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 flex items-center justify-center gap-2"
               >
-                <Send className="w-4 h-4" />
+                <Send className="w-4 h-4 text-brand-500" />
                 <span>{t.hero.contactBtn}</span>
               </a>
             </motion.div>
@@ -190,15 +177,6 @@ export const Hero = () => {
                   className="p-2.5 rounded-xl text-slate-600 dark:text-slate-300 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 hover:text-brand-500 dark:hover:text-brand-400 hover:scale-110 transition-all duration-200"
                 >
                   <Linkedin className="w-5 h-5" />
-                </a>
-                <a
-                  href={profileData.socials.whatsapp}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="WhatsApp Chat"
-                  className="p-2.5 rounded-xl text-slate-600 dark:text-slate-300 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 hover:text-emerald-500 hover:scale-110 transition-all duration-200"
-                >
-                  <MessageCircle className="w-5 h-5" />
                 </a>
                 <a
                   href={profileData.socials.email}
@@ -240,10 +218,17 @@ export const Hero = () => {
                 {/* Photo Image Container with exact 894x1280 aspect ratio */}
                 <div className="relative w-full aspect-[894/1280] max-h-[530px] overflow-hidden bg-slate-100 dark:bg-slate-900">
                   <img
-                    src="/image/foto_andre.jpeg"
-                    alt="Andre Sarlindo"
+                    src={profileData.avatar}
+                    alt={profileData.name}
                     width={894}
                     height={1280}
+                    onError={(e) => {
+                      if (e.target.src.endsWith('.jpg')) {
+                        e.target.src = '/image/foto_andre.jpeg';
+                      } else if (e.target.src.endsWith('.jpeg')) {
+                        e.target.src = '/image/foto_andre.jfif';
+                      }
+                    }}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="eager"
                   />

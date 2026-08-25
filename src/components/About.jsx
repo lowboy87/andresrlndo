@@ -7,12 +7,12 @@ import {
   CheckCircle2, 
   Award, 
   Sparkles,
-  Download,
   MapPin,
   Building2,
   Calendar,
   BookOpen,
-  FileDown,
+  Send,
+  ArrowRight,
   ShieldCheck,
   Smartphone
 } from 'lucide-react';
@@ -222,22 +222,20 @@ export const About = () => {
               <p className="text-xs text-slate-600 dark:text-slate-400 mb-5">
                 {t.about.ctaDesc}
               </p>
-              <div className="flex flex-col gap-2.5">
-                <a
-                  href={profileData.contact.cvUrl}
-                  download="CV-ANDRE SARLINDO.pdf"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm btn-theme-primary"
-                >
-                  <FileDown className="w-4 h-4" />
-                  <span>{t.about.ctaDownload}</span>
-                </a>
+              <div className="flex flex-col sm:flex-row lg:flex-col gap-2.5">
                 <a
                   href="#contact"
-                  className="w-full text-center px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm text-slate-800 dark:text-slate-200 bg-white/80 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-300/80 dark:border-slate-700 transition-all"
+                  className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm btn-theme-primary shadow-md transition-all"
                 >
-                  {t.about.ctaContact}
+                  <Send className="w-4 h-4" />
+                  <span>{t.about.ctaContact}</span>
+                </a>
+                <a
+                  href="#projects"
+                  className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm text-slate-800 dark:text-slate-200 bg-white/80 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-300/80 dark:border-slate-700 transition-all"
+                >
+                  <span>{t.about.ctaProjects || 'Lihat Proyek'}</span>
+                  <ArrowRight className="w-4 h-4 text-brand-500" />
                 </a>
               </div>
             </div>

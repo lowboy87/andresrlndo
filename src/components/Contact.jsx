@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { 
   Sparkles, 
   Mail, 
-  MessageCircle, 
   Github, 
   Linkedin, 
   Send, 
@@ -11,7 +10,7 @@ import {
   Copy, 
   Check, 
   ArrowUpRight,
-  Clock
+  Globe
 } from 'lucide-react';
 import { profileData } from '../data/profile';
 import { useLanguage } from '../context/LanguageContext';
@@ -26,7 +25,6 @@ export const Contact = () => {
   });
 
   const [copiedEmail, setCopiedEmail] = useState(false);
-  const [sendMethod, setSendMethod] = useState('email'); // 'email' or 'whatsapp'
 
   const handleChange = (e) => {
     setFormData(prev => ({
@@ -44,16 +42,8 @@ export const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     const { name, email, subject, message } = formData;
-
-    if (sendMethod === 'whatsapp') {
-      const waText = encodeURIComponent(
-        `Halo Andre Sarlindo,\n\nNama: ${name}\nEmail: ${email}\nSubjek: ${subject}\n\nPesan:\n${message}`
-      );
-      window.open(`https://wa.me/${profileData.contact.whatsapp}?text=${waText}`, '_blank');
-    } else {
-      const mailtoUrl = `mailto:${profileData.contact.email}?subject=${encodeURIComponent(subject || 'Inquiry dari Portfolio')}&body=${encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`)}`;
-      window.location.href = mailtoUrl;
-    }
+    const mailtoUrl = `mailto:${profileData.contact.email}?subject=${encodeURIComponent(subject || 'Inquiry dari Portfolio')}&body=${encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`)}`;
+    window.location.href = mailtoUrl;
   };
 
   return (
@@ -140,7 +130,7 @@ export const Contact = () => {
                   </div>
                   <div>
                     <p className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase">Email</p>
-                    <p className="text-sm font-bold text-slate-900 dark:text-white">{profileData.contact.displayEmail}</p>
+                    <p className="text-sm font-bold text-slate-900 dark:text-white break-all">{profileData.contact.displayEmail}</p>
                   </div>
                 </div>
                 <button
@@ -152,57 +142,63 @@ export const Contact = () => {
                 </button>
               </div>
 
-              {/* WhatsApp item */}
-              <a
-                href={profileData.socials.whatsapp}
-                target="_blank"
-                rel="noreferrer"
-                className="group p-4 rounded-2xl glass-card border border-slate-200 dark:border-white/10 shadow-sm hover:border-emerald-500/40 flex items-center justify-between transition-all"
-              >
-                <div className="flex items-center gap-3.5">
-                  <div className="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 group-hover:scale-110 transition-transform">
-                    <MessageCircle className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <p className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase">WhatsApp</p>
-                    <p className="text-sm font-bold text-slate-900 dark:text-white">{profileData.contact.displayWhatsapp}</p>
-                  </div>
-                </div>
-                <ArrowUpRight className="w-5 h-5 text-slate-400 group-hover:text-emerald-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-              </a>
-
               {/* Social Channels Row */}
-              <div className="grid grid-cols-2 gap-3 pt-1">
+              <div className="grid grid-cols-2 gap-3">
                 <a
                   href={profileData.socials.github}
                   target="_blank"
                   rel="noreferrer"
-                  className="group p-3.5 rounded-2xl glass-card border border-slate-200 dark:border-white/10 flex items-center gap-3 hover:border-brand-500/40 transition-all"
+                  className="group p-3.5 rounded-2xl glass-card border border-slate-200 dark:border-white/10 flex items-center justify-between hover:border-brand-500/40 transition-all"
                 >
-                  <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 group-hover:text-brand-500">
-                    <Github className="w-4 h-4" />
+                  <div className="flex items-center gap-3">
+                    <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 group-hover:text-brand-500">
+                      <Github className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-[10px] text-slate-400 uppercase font-semibold">GitHub</p>
+                      <p className="text-xs font-bold text-slate-900 dark:text-white">Profile</p>
+                    </div>
                   </div>
-                  <div>
-                    <p className="text-[10px] text-slate-400 uppercase font-semibold">GitHub</p>
-                    <p className="text-xs font-bold text-slate-900 dark:text-white">Profile</p>
-                  </div>
+                  <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-brand-500 transition-all" />
                 </a>
 
                 <a
                   href={profileData.socials.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="group p-3.5 rounded-2xl glass-card border border-slate-200 dark:border-white/10 flex items-center gap-3 hover:border-blue-500/40 transition-all"
+                  className="group p-3.5 rounded-2xl glass-card border border-slate-200 dark:border-white/10 flex items-center justify-between hover:border-blue-500/40 transition-all"
                 >
-                  <div className="p-2 rounded-lg bg-blue-500/10 text-blue-600 dark:text-blue-400 group-hover:scale-110">
-                    <Linkedin className="w-4 h-4" />
+                  <div className="flex items-center gap-3">
+                    <div className="p-2 rounded-lg bg-blue-500/10 text-blue-600 dark:text-blue-400 group-hover:scale-110">
+                      <Linkedin className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <p className="text-[10px] text-slate-400 uppercase font-semibold">LinkedIn</p>
+                      <p className="text-xs font-bold text-slate-900 dark:text-white">Connect</p>
+                    </div>
                   </div>
-                  <div>
-                    <p className="text-[10px] text-slate-400 uppercase font-semibold">LinkedIn</p>
-                    <p className="text-xs font-bold text-slate-900 dark:text-white">Connect</p>
-                  </div>
+                  <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-blue-500 transition-all" />
                 </a>
               </div>
+
+              {/* Portfolio live website card */}
+              <a
+                href={profileData.contact.portfolioUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="group p-4 rounded-2xl glass-card border border-slate-200 dark:border-white/10 shadow-sm hover:border-brand-500/40 flex items-center justify-between transition-all"
+              >
+                <div className="flex items-center gap-3.5">
+                  <div className="p-2.5 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 group-hover:scale-110 transition-transform">
+                    <Globe className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <p className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase">Portfolio Domain</p>
+                    <p className="text-sm font-bold text-slate-900 dark:text-white">andev-id-portfolio.vercel.app</p>
+                  </div>
+                </div>
+                <ArrowUpRight className="w-5 h-5 text-slate-400 group-hover:text-brand-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+              </a>
             </div>
           </motion.div>
 
@@ -215,35 +211,17 @@ export const Contact = () => {
             className="lg:col-span-7"
           >
             <div className="p-8 sm:p-9 rounded-3xl glass-card border border-slate-200 dark:border-white/10 shadow-xl">
-              <div className="flex items-center justify-between mb-6 pb-4 border-b border-slate-200 dark:border-white/10">
-                <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-                  Kirim Pesan Cepat
-                </h3>
-                
-                {/* Method selector */}
-                <div className="flex items-center gap-1.5 p-1 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
-                  <button
-                    type="button"
-                    onClick={() => setSendMethod('email')}
-                    className={`px-3 py-1 rounded-lg text-xs font-semibold transition-all ${
-                      sendMethod === 'email'
-                        ? 'bg-brand-600 text-white shadow-sm'
-                        : 'text-slate-600 dark:text-slate-400'
-                    }`}
-                  >
-                    Email
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setSendMethod('whatsapp')}
-                    className={`px-3 py-1 rounded-lg text-xs font-semibold transition-all ${
-                      sendMethod === 'whatsapp'
-                        ? 'bg-emerald-600 text-white shadow-sm'
-                        : 'text-slate-600 dark:text-slate-400'
-                    }`}
-                  >
-                    WhatsApp
-                  </button>
+              <div className="mb-6 pb-4 border-b border-slate-200 dark:border-white/10 flex items-center justify-between">
+                <div>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white">
+                    {t.contact.formTitle}
+                  </h3>
+                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                    {lang === 'id' ? 'Kirim pesan langsung ke email resmi saya' : 'Send a direct message to my official email'}
+                  </p>
+                </div>
+                <div className="p-2 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400">
+                  <Mail className="w-5 h-5" />
                 </div>
               </div>
 
@@ -251,13 +229,13 @@ export const Contact = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
-                      Nama Lengkap *
+                      {t.contact.nameLabel}
                     </label>
                     <input
                       type="text"
                       name="name"
                       required
-                      placeholder="Masukkan nama Anda"
+                      placeholder={t.contact.namePlaceholder}
                       value={formData.name}
                       onChange={handleChange}
                       className="w-full px-4 py-3 rounded-xl bg-white/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all"
@@ -266,13 +244,13 @@ export const Contact = () => {
 
                   <div>
                     <label className="block text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
-                      Alamat Email *
+                      {t.contact.emailLabel}
                     </label>
                     <input
                       type="email"
                       name="email"
                       required
-                      placeholder="nama@perusahaan.com"
+                      placeholder={t.contact.emailPlaceholder}
                       value={formData.email}
                       onChange={handleChange}
                       className="w-full px-4 py-3 rounded-xl bg-white/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all"
@@ -282,13 +260,13 @@ export const Contact = () => {
 
                 <div>
                   <label className="block text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
-                    Subjek *
+                    {t.contact.subjectLabel}
                   </label>
                   <input
                     type="text"
                     name="subject"
                     required
-                    placeholder="Contoh: Tawaran Pekerjaan / Pembuatan Web App"
+                    placeholder={t.contact.subjectPlaceholder}
                     value={formData.subject}
                     onChange={handleChange}
                     className="w-full px-4 py-3 rounded-xl bg-white/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all"
@@ -297,13 +275,13 @@ export const Contact = () => {
 
                 <div>
                   <label className="block text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
-                    Pesan / Keterangan Proyek *
+                    {t.contact.msgLabel}
                   </label>
                   <textarea
                     name="message"
                     required
                     rows="4"
-                    placeholder="Tuliskan detail kebutuhan, pertanyaan, atau ruang lingkup proyek..."
+                    placeholder={t.contact.msgPlaceholder}
                     value={formData.message}
                     onChange={handleChange}
                     className="w-full px-4 py-3 rounded-xl bg-white/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all resize-none"
@@ -312,15 +290,11 @@ export const Contact = () => {
 
                 <button
                   type="submit"
-                  className={`w-full py-3.5 px-6 rounded-xl font-bold text-sm text-white shadow-lg flex items-center justify-center gap-2 transition-all ${
-                    sendMethod === 'whatsapp'
-                      ? 'bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 shadow-emerald-500/25 hover:shadow-emerald-500/35'
-                      : 'btn-theme-primary'
-                  }`}
+                  className="w-full py-3.5 px-6 rounded-xl font-bold text-sm text-white shadow-lg flex items-center justify-center gap-2 btn-theme-primary transition-all"
                 >
                   <Send className="w-4 h-4" />
                   <span>
-                    {sendMethod === 'whatsapp' ? 'Kirim via WhatsApp' : 'Kirim via Email Client'}
+                    {t.contact.submitEmail}
                   </span>
                 </button>
               </form>

@@ -16,7 +16,7 @@ export const projects = [
     period: "Mei 2026 – Juli 2026",
     tagline: "Sistem Pemetaan Monitoring Analisis & Rencana Terpadu Irigasi Rawa",
     description: "Sistem pemetaan spasial dan monitoring terpadu daerah irigasi rawa untuk Dinas PUPR Kabupaten Siak guna mendukung analisis debit air, rencana pemeliharaan saluran, dan pengelolaan infrastruktur pertanian.",
-    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/smart-irwa.jpg",
     techStack: ["Laravel", "PHP", "MySQL", "GIS Mapping", "JavaScript", "Bootstrap", "REST API"],
     features: [
       "Pemetaan Spasial Daerah Irigasi Rawa Kabupaten Siak",
@@ -31,14 +31,14 @@ export const projects = [
   },
   {
     id: "disdik-sarpras-siak",
-    title: "Sistem Digitalisasi Sarpras Sekolah Kab. Siak",
+    title: "SIP-SAPRAS Sistem Informasi Sarana & Prasarana Sekolah",
     category: "Government & GIS",
     categoryLabel: "Government / Education",
     client: "Dinas Pendidikan Kabupaten Siak, Riau",
     period: "Mei 2026 – Juli 2026",
     tagline: "Digitalisasi Pelaporan, Monitoring & Tata Kelola Sarana Prasarana Sekolah",
     description: "Sistem digitalisasi terpadu untuk pelaporan kondisi fisik gedung dan sarana prasarana sekolah di seluruh kecamatan Kabupaten Siak secara realtime, akuntabel, dan transparan.",
-    image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/sip-sapras.jpg",
     techStack: ["Laravel", "PHP", "MySQL", "Tailwind CSS", "JavaScript", "REST API"],
     features: [
       "Pelaporan Kondisi Bangunan & Fasilitas Sekolah Realtime",
@@ -60,7 +60,7 @@ export const projects = [
     period: "Juli 2026 – Juli 2026",
     tagline: "Sistem Informasi Manajemen & Monitoring Kinerja Pegawai",
     description: "Aplikasi web manajemen kinerja pegawai yang memudahkan penilaian capaian target kerja aparatur, pemantauan tugas harian, dan evaluasi berkala di lingkungan Diskominfo Kabupaten Pelalawan.",
-    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/simksdm-pelalawan.jpg",
     techStack: ["PHP", "Laravel", "MySQL", "Bootstrap", "JavaScript", "REST API"],
     features: [
       "Manajemen Data Pegawai & Struktur Jabatan",
@@ -82,7 +82,12 @@ export const projects = [
     period: "Juni 2026 – Juli 2026",
     tagline: "Pemetaan Sebaran ISPA dengan Nearest Neighbor Analysis & Indeks Moran",
     description: "Sistem Informasi Geografis epidemiologi yang menerapkan algoritma spasial Nearest Neighbor Analysis (NNA) dan Indeks Moran untuk mengidentifikasi pola klaster dan autokorelasi spasial penyebaran penyakit ISPA.",
-    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/ispa-1.jpg",
+    images: [
+      "/image/project/ispa-1.jpg",
+      "/image/project/ispa-2.jpg",
+      "/image/project/ispa-3.jpg"
+    ],
     techStack: ["PHP", "MySQL", "GIS Spatial Math", "Leaflet JS", "Bootstrap", "JavaScript"],
     features: [
       "Pemetaan Titik Kasus Penderita ISPA berbasis Geospasial",
@@ -104,7 +109,12 @@ export const projects = [
     period: "Juni 2026 – Juli 2026",
     tagline: "Sistem Informasi Geografis Pemantauan & Pemetaan Kasus DBD",
     description: "Aplikasi GIS monitoring persebaran kasus Demam Berdarah Dengue (DBD) untuk memetakan lokasi temuan jentik, deteksi dini potensi outbreak, dan evaluasi kegiatan fogging.",
-    image: "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/dbd-1.jpg",
+    images: [
+      "/image/project/dbd-1.jpg",
+      "/image/project/dbd-2.jpg",
+      "/image/project/dbd-3.jpg"
+    ],
     techStack: ["PHP Native", "MySQL", "GIS Leaflet", "JavaScript", "HTML5", "CSS3"],
     features: [
       "Plotting Titik Persebaran Kasus Positif DBD",
@@ -126,7 +136,11 @@ export const projects = [
     period: "Maret 2026 – April 2026",
     tagline: "Aplikasi Kasir Modern Point of Sale Terintegrasi PWA",
     description: "Sistem Point of Sale (POS) ritel frozen food berbasis web yang terintegrasi penuh dengan platform e-commerce, dilengkapi kapabilitas Progressive Web App (PWA) untuk transaksi kasir cepat dan offline-ready.",
-    image: "https://images.unsplash.com/photo-1556742049-0a67c5574f73?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/funfrozenfood-thumb.jpg",
+    images: [
+      "/image/project/funfrozenfood-thumb.jpg",
+      "/image/project/poskasir-thumb.jpg"
+    ],
     techStack: ["React.js", "PWA", "Node.js", "MySQL", "Tailwind CSS", "REST API"],
     features: [
       "Antarmuka Kasir POS Cepat dengan Scanner Barcode",
@@ -148,7 +162,12 @@ export const projects = [
     period: "Juni 2025 – Juli 2025",
     tagline: "Optimasi Layanan Penjualan Berbasis Web dengan Feature-Driven Development",
     description: "Sistem informasi manajemen dan penjualan komprehensif yang dikembangkan dengan metodologi Feature-Driven Development (FDD) untuk mengotomatisasi pencatatan pesanan kustom, stok kain, dan pembukuan finansial toko.",
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/afdalgorden-1.jpg",
+    images: [
+      "/image/project/afdalgorden-1.jpg",
+      "/image/project/afdalgorden-2.jpg",
+      "/image/project/afdalgorden-3.jpg"
+    ],
     techStack: ["PHP", "MySQL", "Bootstrap", "JavaScript", "FDD Framework"],
     features: [
       "Katalog Produk Gorden & Simulasi Biaya Ukuran Custom",
@@ -170,7 +189,12 @@ export const projects = [
     period: "Proyek Mandiri",
     tagline: "Platform E-Commerce Berbasis Arsitektur PHP MVC Modern",
     description: "Platform e-commerce katalog laptop dengan arsitektur PHP MVC, fitur perbandingan spesifikasi interaktif, sistem kalkulasi voucher diskon dinamis, dan dashboard admin komprehensif.",
-    image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/tokolaptop-1.jpg",
+    images: [
+      "/image/project/tokolaptop-1.jpg",
+      "/image/project/tokolaptop-2.jpg",
+      "/image/project/tokolaptop-3.jpg"
+    ],
     techStack: ["PHP Native MVC", "MySQL", "JavaScript", "Tailwind CSS", "AJAX"],
     features: [
       "Fitur Filter Spesifikasi Canggih (Processor, RAM, VGA)",
@@ -192,7 +216,7 @@ export const projects = [
     period: "Proyek Mandiri",
     tagline: "Sistem Monitoring & Pengawasan Program Makan Bergizi Sekolah",
     description: "Aplikasi transparansi dan akuntabilitas untuk memonitor distribusi menu, pemenuhan standar gizi, serta pelaporan penerimaan Program Makan Bergizi Gratis (MBG) di sekolah.",
-    image: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/simbangizi-thumb.jpg",
     techStack: ["Laravel", "React", "MySQL", "Tailwind CSS", "Chart.js"],
     features: [
       "Pencatatan Komposisi Kalori & Nutrisi Menu Harian",
@@ -206,69 +230,46 @@ export const projects = [
     featured: false
   },
   {
-    id: "healthymom-baby",
-    title: "Healthymom & Baby Digital Platform",
-    category: "Health & Education",
-    categoryLabel: "Health Platform",
-    client: "Proyek Mandiri",
-    period: "Proyek Mandiri",
-    tagline: "Platform Digital Pemantauan Kesehatan Ibu Hamil dan Bayi",
-    description: "Platform digital untuk pendampingan ibu hamil dan tumbuh kembang anak, mencakup jadwal imunisasi, kalkulator perkiraan persalinan, dan panduan nutrisi terpercaya.",
-    image: "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=800&auto=format&fit=crop",
-    techStack: ["React.js", "Node.js", "MySQL", "Tailwind CSS", "REST API"],
-    features: [
-      "Tracking Tahapan Kehamilan & Estimasi Kelahiran (HPL)",
-      "Buku KIA Digital & Pengingat Jadwal Imunisasi Balita",
-      "Pencatatan Kurva Pertumbuhan Berat & Tinggi Badan Bayi",
-      "Artikel Edukasi Kesehatan dari Tenaga Medis"
-    ],
-    liveUrl: "#",
-    githubUrl: "https://github.com/andresarlindo",
-    featured: false
-  },
-  {
-    id: "e-absensi-ai-gps",
-    title: "E-Absensi AI & Koordinat GPS",
+    id: "ai-text-content-detector",
+    title: "Sistem Deteksi & Analisis Keaslian Teks AI",
     category: "Web App & SaaS",
-    categoryLabel: "AI & Geolocation System",
-    client: "Proyek Mandiri",
-    period: "Proyek Mandiri",
-    tagline: "Sistem Presensi Digital Berbasis Face Recognition & Geofencing GPS",
-    description: "Sistem absensi digital cerdas yang memanfaatkan verifikasi wajah berbasis AI dan validasi radius koordinat GPS untuk mencegah kecurangan presensi karyawan atau mahasiswa.",
-    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop",
-    techStack: ["React.js", "PHP Laravel", "AI Face API", "Geolocation API", "MySQL"],
+    categoryLabel: "AI & NLP Detection Platform",
+    client: "Riset AI & Audit Integritas Digital",
+    period: "2026",
+    tagline: "Deteksi Probabilitas Teks Buatan AI (ChatGPT, GPT-4, Gemini) & Human",
+    description: "Sistem deteksi dan analisis keaslian konten teks berbasis kecerdasan buatan (AI) terpadu untuk mendeteksi probabilitas teks buatan AI (seperti ChatGPT, GPT-4, Gemini) maupun tulisan manusia, guna mendukung integritas akademik, verifikasi dokumen, dan audit orisinalitas konten.",
+    image: "/image/project/analisis-1.jpeg",
+    images: [
+      "/image/project/analisis-1.jpeg",
+      "/image/project/analisis-2.jpeg",
+      "/image/project/analisis-3.jpeg",
+      "/image/project/analisis-4.jpeg",
+      "/image/project/codingan.jpg"
+    ],
+    techStack: [
+      "PHP",
+      "Python",
+      "FastAPI",
+      "MySQL",
+      "PyTorch",
+      "Transformers",
+      "Scikit-Learn",
+      "XGBoost",
+      "JavaScript",
+      "Bootstrap",
+      "Chart.js",
+      "REST API"
+    ],
     features: [
-      "Presensi Realtime dengan Deteksi Wajah AI (Liveness)",
-      "Validasi Radius Lokasi (Geofencing GPS)",
-      "Pengajuan Cuti, Izin Sakit, & Lembur Terintegrasi",
-      "Rekapitulasi Kehadiran & Kalkulasi Jam Kerja Otomatis",
-      "Panel HRD dengan Statistik Kehadiran Grafis"
+      "Deteksi Teks Real-Time & Analisis Probabilitas AI vs Human",
+      "Pemindaian & Ekstraksi Dokumen Multi-Format (PDF, DOCX, TXT)",
+      "Analisis Metrik NLP (Perplexity, Burstiness & Machine Learning Inference)",
+      "Riwayat Pemindaian Terperinci & Ekspor Laporan Analisis (PDF)",
+      "Panel Kontrol Admin, Manajemen Pengguna & Konfigurasi Threshold Model"
     ],
     liveUrl: "#",
     githubUrl: "https://github.com/andresarlindo",
-    featured: false
-  },
-  {
-    id: "logitrack-truck",
-    title: "Logitrack - Sistem Manajemen Logistik Truk",
-    category: "Web App & SaaS",
-    categoryLabel: "Logistics Management",
-    client: "Proyek Mandiri",
-    period: "Proyek Mandiri",
-    tagline: "Monitoring Operasional Truk & Distribusi Kargo",
-    description: "Aplikasi web manajemen armada logistik untuk memantau rute pengiriman, status muatan truk, riwayat konsumsi bahan bakar, dan penjadwalan perawatan kendaraan secara terpusat.",
-    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop",
-    techStack: ["Laravel", "MySQL", "Livewire", "Tailwind CSS", "Mapbox"],
-    features: [
-      "Manajemen Armada Truk, Pengemudi & Dokumen Kendaraan",
-      "Penjadwalan Surat Jalan & Rute Distribusi Kargo",
-      "Monitoring Status Pengiriman (On Route, Delivered)",
-      "Pencatatan Biaya Operasional & Bahan Bakar",
-      "Laporan Efisiensi Pengiriman per Periode"
-    ],
-    liveUrl: "#",
-    githubUrl: "https://github.com/andresarlindo",
-    featured: false
+    featured: true
   },
   {
     id: "siparkir-qr",
@@ -279,7 +280,7 @@ export const projects = [
     period: "Proyek Mandiri",
     tagline: "Verifikasi Keaslian Juru Parkir Resmi via Scan QR Code",
     description: "Sistem monitoring juru parkir resmi berbasis web untuk membantu masyarakat memverifikasi identitas legal juru parkir dan transparansi tarif retribusi melalui pemindaian QR Code.",
-    image: "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/siparkir-thumb.jpg",
     techStack: ["PHP", "MySQL", "QR Code Engine", "Bootstrap", "JavaScript"],
     features: [
       "Generate ID & QR Code Unik untuk Tiap Juru Parkir Resmi",
@@ -301,34 +302,13 @@ export const projects = [
     period: "Proyek Mandiri",
     tagline: "Portal Informasi Destinasi & Pemesanan E-Tiket Wisata",
     description: "Platform digital pariwisata yang mempermudah wisatawan mengeksplorasi objek wisata di Kota Bukittinggi, Sumatera Barat, serta melakukan pemesanan e-tiket destinasi wisata secara praktis.",
-    image: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/wisatabukittinggi-thumb.jpg",
     techStack: ["Laravel", "MySQL", "Tailwind CSS", "JavaScript", "Midtrans Payment"],
     features: [
       "Katalog Destinasi Wisata dengan Ulasan & Galeri Foto",
       "Pemesanan E-Tiket Masuk Wisata dengan QR Code",
       "Integrasi Payment Gateway Pembayaran Digital",
       "Panduan Rute & Fasilitas di Sekitar Lokasi Wisata"
-    ],
-    liveUrl: "#",
-    githubUrl: "https://github.com/andresarlindo",
-    featured: false
-  },
-  {
-    id: "kopi-keliling-pos",
-    title: "Sistem Manajemen Usaha Kopi Keliling",
-    category: "E-Commerce & POS",
-    categoryLabel: "Business & Route Management",
-    client: "Proyek Mandiri",
-    period: "Proyek Mandiri",
-    tagline: "Aplikasi Pengelolaan Pesanan, Keuangan & Rute Distribusi Kopi",
-    description: "Aplikasi web ringkas untuk membantu pelaku usaha kopi keliling mengelola pesanan harian, pencatatan kas masuk/keluar, dan pemetaan rute titik jualan yang strategis.",
-    image: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=800&auto=format&fit=crop",
-    techStack: ["PHP", "MySQL", "Bootstrap", "Leaflet JS", "JavaScript"],
-    features: [
-      "Pencatatan Pesanan Kopi Cepat (Quick Order)",
-      "Buku Kas Harian & Rekapitulasi Laba Kotor/Bersih",
-      "Penjadwalan Rute Titik Mangkal Barista Keliling",
-      "Manajemen Stok Biji Kopi, Cup & Bahan Baku"
     ],
     liveUrl: "#",
     githubUrl: "https://github.com/andresarlindo",
@@ -343,7 +323,7 @@ export const projects = [
     period: "Proyek Mandiri",
     tagline: "Platform Pencarian Tempat Kos Terbaik di Sekitar Kampus",
     description: "Website direktori dan pemesanan sewa kamar kos di sekitar kampus yang dilengkapi filter harga, fasilitas kamar, ulasan penghuni, serta kontak langsung ke pemilik kos.",
-    image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/koskampus-thumb.jpg",
     techStack: ["PHP", "CodeIgniter", "MySQL", "Bootstrap", "JavaScript"],
     features: [
       "Filter Pencarian Berdasarkan Jarak ke Kampus & Budget",
@@ -364,7 +344,7 @@ export const projects = [
     period: "Agustus 2024 – September 2024",
     tagline: "Redesain Website Profil Instansi & Portal Berita Publik",
     description: "Proyek redesain website resmi Biro Perekonomian Provinsi Riau untuk meningkatkan tampilan modern, kecepatan akses, dan kemudahan penyampaian informasi berita ekonomi kepada publik.",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/websiteinstansi-thumb.jpg",
     techStack: ["PHP", "MySQL", "Bootstrap 5", "JavaScript", "Figma Design"],
     features: [
       "Desain Antarmuka Modern & Responsif Standar Portal Pemerintah",
@@ -385,7 +365,11 @@ export const projects = [
     period: "Proyek Klien",
     tagline: "Company Profile & Sistem Manajemen Penjualan Solusi Otomotif",
     description: "Website profil perusahaan dan katalog online otomotif yang terintegrasi dengan sistem informasi manajemen penjualan, pelacakan performa sales person, dan inventory produk sparepart.",
-    image: "https://images.unsplash.com/photo-1486006920555-c77dce18193b?q=80&w=800&auto=format&fit=crop",
+    image: "/image/project/algagroup-thumb.jpg",
+    images: [
+      "/image/project/algagroup-thumb.jpg",
+      "/image/project/algariautjaya-thumb.jpg"
+    ],
     techStack: ["PHP", "MySQL", "Bootstrap", "JavaScript", "HTML5/CSS3"],
     features: [
       "Website Company Profile & Katalog Solusi Otomotif",

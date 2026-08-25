@@ -1,7 +1,7 @@
 export const profileData = {
   name: "Andre Sarlindo",
   shortName: "Andre",
-  avatar: "/image/foto_andre.jpeg",
+  avatar: "/image/foto_andre.jpg",
   title: "Fullstack Web & Mobile Software Developer & Informatics Engineering Graduate",
   badge: "Available For Opportunities",
 
@@ -30,8 +30,6 @@ export const profileData = {
   contact: {
     email: "andreesarlindo877@gmail.com",
     displayEmail: "andreesarlindo877@gmail.com",
-    whatsapp: "6285805747491",
-    displayWhatsapp: "+62 858-0574-7491",
     location: "Pekanbaru, Riau, Indonesia",
     portfolioUrl: "https://andev-id-portfolio.vercel.app",
     cvUrl: "/CV-ANDRE SARLINDO.pdf",
@@ -40,7 +38,6 @@ export const profileData = {
   socials: {
     github: "https://github.com/andresarlindo",
     linkedin: "https://linkedin.com/in/andresarlindo",
-    whatsapp: "https://wa.me/6285805747491",
     email: "mailto:andreesarlindo877@gmail.com",
     portfolio: "https://andev-id-portfolio.vercel.app",
     cv: "/CV-ANDRE SARLINDO.pdf"

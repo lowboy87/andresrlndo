@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion';
 import { 
-  Moon, Sun, Menu, X, Code2, Sparkles, FileDown, 
+  Moon, Sun, Menu, X, Code2, Sparkles, 
   Home, User, Cpu, Briefcase, Layers, Award, Send, 
-  ChevronRight, Github, Linkedin, MessageCircle, Mail,
+  ChevronRight, Github, Linkedin, Mail,
   Globe
 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
@@ -223,17 +223,6 @@ export const Navbar = () => {
               </button>
 
               <a
-                href={profileData.contact.cvUrl}
-                download="CV-ANDRE SARLINDO.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 transition-all duration-200 flex-shrink-0"
-              >
-                <FileDown className="w-3.5 h-3.5" style={{ color: 'var(--primary-color)' }} />
-                <span>{t.nav.cv}</span>
-              </a>
-
-              <a
                 href="#contact"
                 className="px-3.5 py-1.5 rounded-xl text-xs xl:text-sm font-semibold btn-theme-primary flex items-center gap-1.5 flex-shrink-0 whitespace-nowrap"
               >
@@ -366,27 +355,14 @@ export const Navbar = () => {
 
               {/* Bottom Quick Action CTAs */}
               <div className="pt-3 mt-2 border-t border-slate-200/60 dark:border-white/5 space-y-2.5">
-                <div className="grid grid-cols-2 gap-2">
-                  <a
-                    href={profileData.contact.cvUrl}
-                    download="CV-ANDRE SARLINDO.pdf"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl text-xs font-bold text-slate-800 dark:text-slate-200 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 transition-all"
-                  >
-                    <FileDown className="w-3.5 h-3.5" style={{ color: 'var(--primary-color)' }} />
-                    <span>Unduh CV</span>
-                  </a>
-
-                  <a
-                    href="#contact"
-                    onClick={(e) => handleNavClick(e, '#contact')}
-                    className="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl text-xs font-bold btn-theme-primary shadow-md transition-all cursor-pointer"
-                  >
-                    <Sparkles className="w-3.5 h-3.5" />
-                    <span>Hire Me</span>
-                  </a>
-                </div>
+                <a
+                  href="#contact"
+                  onClick={(e) => handleNavClick(e, '#contact')}
+                  className="w-full flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl text-xs font-bold btn-theme-primary shadow-md transition-all cursor-pointer"
+                >
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>Hire Me</span>
+                </a>
 
                 {/* Minimalist Social Media Row */}
                 <div className="flex items-center justify-center gap-3 pt-1">
@@ -407,15 +383,6 @@ export const Navbar = () => {
                     className="p-2 rounded-lg text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/5 transition-all"
                   >
                     <Linkedin className="w-4 h-4" />
-                  </a>
-                  <a
-                    href={profileData.socials.whatsapp}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="WhatsApp"
-                    className="p-2 rounded-lg text-slate-500 hover:text-emerald-500 dark:text-slate-400 dark:hover:text-emerald-400 hover:bg-slate-100 dark:hover:bg-white/5 transition-all"
-                  >
-                    <MessageCircle className="w-4 h-4" />
                   </a>
                   <a
                     href={profileData.socials.email}

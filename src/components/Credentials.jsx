@@ -70,7 +70,7 @@ export const Credentials = () => {
                   Sertifikasi & Lisensi Resmi
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
-                  {certifications.length} Sertifikat terdaftar dalam CV
+                  {certifications.length} Sertifikat Kompetensi & Pelatihan Terverifikasi
                 </p>
               </div>
             </div>
@@ -89,7 +89,7 @@ export const Credentials = () => {
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-2.5">
                       <span className="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-brand-500/10 text-brand-600 dark:text-brand-400">
-                        {cert.badge}
+                        {cert.badge || cert.category}
                       </span>
                       <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
                     </div>
@@ -121,7 +121,7 @@ export const Credentials = () => {
                   Pengalaman Organisasi
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
-                  Aktivitas kemahasiswaan & kepengurusan
+                  Badan Legislatif Mahasiswa (BLM)
                 </p>
               </div>
             </div>
@@ -129,7 +129,7 @@ export const Credentials = () => {
             <div className="space-y-4">
               {organizations.map((org, index) => (
                 <motion.div
-                  key={org.id}
+                  key={org.id || org.role}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-40px" }}
@@ -169,30 +169,6 @@ export const Credentials = () => {
                 </motion.div>
               ))}
             </div>
-
-            {/* Quick CV Banner */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="p-5 rounded-2xl bg-gradient-to-r from-brand-600/10 to-indigo-600/10 border border-brand-500/20 text-center"
-            >
-              <h4 className="text-sm font-bold text-slate-900 dark:text-white">
-                Ingin Meninjau Riwayat Lengkap?
-              </h4>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1 mb-3">
-                Dokumen CV memuat seluruh deskripsi detail pekerjaan, link project, dan riwayat pendidikan.
-              </p>
-              <a
-                href="/CV-ANDRE SARLINDO.pdf"
-                download="CV-ANDRE SARLINDO.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-bold btn-theme-primary"
-              >
-                <span>Unduh File CV-ANDRE SARLINDO.pdf</span>
-              </a>
-            </motion.div>
           </div>
 
         </div>
