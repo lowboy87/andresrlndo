@@ -32,14 +32,12 @@ export const profileData = {
     displayEmail: "andreesarlindo877@gmail.com",
     location: "Pekanbaru, Riau, Indonesia",
     portfolioUrl: "https://andev-id-portfolio.vercel.app",
-    cvUrl: "/CV-ANDRE SARLINDO.pdf",
     status: "Siap Bekerja (Full-time / Remote / On-site)"
   },
   socials: {
     github: "https://github.com/andresarlindo",
     linkedin: "https://linkedin.com/in/andresarlindo",
     email: "mailto:andreesarlindo877@gmail.com",
-    portfolio: "https://andev-id-portfolio.vercel.app",
-    cv: "/CV-ANDRE SARLINDO.pdf"
+    portfolio: "https://andev-id-portfolio.vercel.app"
   }
 };

@@ -109,10 +109,7 @@ export const translations = {
       certTitle: "Sertifikasi & Lisensi Resmi",
       certSub: "Sertifikat Kompetensi & Pelatihan Terverifikasi",
       orgTitle: "Pengalaman Organisasi Kampus",
-      orgSub: "Badan Legislatif Mahasiswa (BLM)",
-      cvBannerTitle: "Ingin Meninjau Riwayat Lengkap?",
-      cvBannerDesc: "Dokumen CV memuat seluruh deskripsi detail pekerjaan, link project, dan riwayat pendidikan.",
-      cvBannerBtn: "Unduh File CV-ANDRE SARLINDO.pdf"
+      orgSub: "Badan Legislatif Mahasiswa (BLM)"
     },
     services: {
       badge: "Services & Capabilities",
@@ -268,10 +265,7 @@ export const translations = {
       certTitle: "Official Certifications & Licenses",
       certSub: "Verified Competency & Course Certificates",
       orgTitle: "Student Organization Experience",
-      orgSub: "Student Legislative Board (BLM)",
-      cvBannerTitle: "Looking for Complete Detailed Background?",
-      cvBannerDesc: "The CV document contains exhaustive descriptions of projects, live links, and educational transcripts.",
-      cvBannerBtn: "Download CV-ANDRE SARLINDO.pdf"
+      orgSub: "Student Legislative Board (BLM)"
     },
     services: {
       badge: "Services & Capabilities",
