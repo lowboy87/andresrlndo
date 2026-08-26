@@ -137,9 +137,6 @@ export const Skills = () => {
           </div>
         </div>
 
-        <p className="text-center text-xs text-slate-600 dark:text-slate-400 mt-6">
-          💡 {lang === 'id' ? 'Arahkan kursor / sentuh untuk menghentikan gerakan' : 'Hover or touch to pause animation'}
-        </p>
       </div>
     </section>
   );
